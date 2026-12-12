@@ -2,1085 +2,391 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Hasya Patel | AI/ML &amp; Full-Stack Engineer</title>
-<meta name="description" content="Hasya Patel — Computer Engineering student and AI/ML & full-stack engineer building intelligent digital products. Open to internships and entry-level roles.">
-<meta name="theme-color" content="#ffffff" id="metaThemeColor">
-<link rel="canonical" href="https://hasyapatel15githubio.vercel.app/">
-
-<!-- Open Graph / WhatsApp / LinkedIn Preview -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Hasya Patel Portfolio">
-<meta property="og:locale" content="en_US">
-<meta property="og:url" content="https://hasyapatel15githubio.vercel.app/">
-<meta property="og:title" content="Hasya Patel | AI/ML &amp; Full-Stack Engineer">
-<meta property="og:description" content="Portfolio of Hasya Patel — Computer Engineering student specializing in Machine Learning, Data Science, Generative AI (RAG/LangChain), and Full-Stack Development.">
-<meta property="og:image" content="https://hasyapatel15githubio.vercel.app/Glossy%20Orange%20H-A%20Monogram%20Badge.png">
-<meta property="og:image:width" content="1024">
-<meta property="og:image:height" content="1024">
-<meta property="og:image:alt" content="Hasya Patel — AI/ML and Full-Stack Engineer Portfolio">
-
-<!-- Twitter / X Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:url" content="https://hasyapatel15githubio.vercel.app/">
-<meta name="twitter:title" content="Hasya Patel | AI/ML &amp; Full-Stack Engineer">
-<meta name="twitter:description" content="Portfolio of Hasya Patel — Computer Engineering student specializing in Machine Learning, Data Science, Generative AI (RAG/LangChain), and Full-Stack Development.">
-<meta name="twitter:image" content="https://hasyapatel15githubio.vercel.app/Glossy%20Orange%20H-A%20Monogram%20Badge.png">
-
-<!-- Favicon (Pointing directly to your existing PNG badge) -->
-<link rel="icon" type="image/png" sizes="32x32" href="./Glossy%20Orange%20H-A%20Monogram%20Badge.png?v=4">
-<link rel="shortcut icon" type="image/png" href="./Glossy%20Orange%20H-A%20Monogram%20Badge.png?v=4">
-<link rel="apple-touch-icon" href="./Glossy%20Orange%20H-A%20Monogram%20Badge.png?v=4">
-<script>
-document.documentElement.className = 'js';
-</script>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasya Patel — AI Developer &amp; Data Engineer</title>
+<meta name="description" content="Portfolio of Hasya Patel: Computer Engineering student at LDRP-ITR building Databricks Medallion pipelines, RAG assistants and full-stack web applications.">
+<meta name="theme-color" content="#1B1B1B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Hasya Patel",
-  "jobTitle": "AI/ML & Full-Stack Engineer",
-  "email": "mailto:studyfor1505@gmail.com",
-  "address": { "@type": "PostalAddress", "addressLocality": "Gandhinagar", "addressRegion": "Gujarat", "addressCountry": "IN" },
-  "sameAs": ["https://github.com/Hasya1505", "https://www.linkedin.com/in/hasya-patel-667b5629b/"]
-}
-</script>
-
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');if(new URLSearchParams(location.search).has('case-study')||location.hash.startsWith('#case-study/'))document.documentElement.classList.add('case-mode');if('scrollRestoration' in history)history.scrollRestoration='manual'</script>
 <style>
-/* =========================================================
-   HYBRID EDITORIAL DESIGN TOKENS
-========================================================= */
-:root {
-  --bg-dark-hero: #1C1C1C;
-  --bg-light-canvas: #FAF8F5;
-  --bg-light-alt: #F3EFE9;
-  --bg-card-surface: #FFFFFF;
+:root{
+  --dark:#1B1B1B;--dark-2:#242424;--ink:#141414;--muted:#66625C;--paper:#FAF8F5;--paper-2:#F1ECE4;
+  --line:#E4DED4;--terra:#E05A36;--terra-2:#FF9A7B;--terra-ink:#B23F1F;--cobalt:#188DFB;--cobalt-ink:#0A6BC9;
+  --display:'Anton','Arial Narrow',Impact,sans-serif;
+  --body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+h1,h2,h3,h4{line-height:1.15}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px}
+.container{width:min(1180px,100% - 40px);margin-inline:auto}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:fixed;left:12px;top:-60px;z-index:500;background:var(--terra);color:#fff;padding:10px 16px;border-radius:8px}
+.skip-link:focus{top:12px}
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--terra),var(--cobalt));z-index:200}
+.eyebrow,.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 12px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--terra-ink)}
+.eyebrow::before,.hero-eyebrow::before{content:'';width:28px;height:2px;background:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:14px;border:1.5px solid transparent;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--terra-ink);color:#fff}
+.btn-primary:hover{box-shadow:0 12px 28px rgba(224,90,54,.35)}
+.btn-cobalt{background:var(--cobalt-ink);color:#fff}
+.btn-cobalt:hover{box-shadow:0 12px 28px rgba(24,141,251,.35)}
+.btn-outline-accent{border-color:var(--terra);color:var(--terra-ink)}
+.btn-outline-accent:hover{background:var(--terra-ink);border-color:var(--terra-ink);color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.3);color:#fff}.btn-ghost:hover{border-color:#fff}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .reveal.in-view{opacity:1;transform:none}
 
-  --accent-primary: #E05A36;
-  --accent-primary-hover: #C94A28;
-  --accent-primary-soft: rgba(224, 90, 54, 0.1);
-  --accent-secondary: #188DFB;
-  --accent-secondary-hover: #0F76D9;
+/* ---------- preloader ---------- */
+.loader{position:fixed;inset:0;z-index:400;color:#fff;overflow:hidden;display:grid;place-items:center}
+.loader-curtain{position:absolute;top:0;bottom:0;width:20.2%;background:var(--dark);transition:transform .8s cubic-bezier(.76,0,.24,1)}
+.loader-curtain:nth-child(1){left:0}.loader-curtain:nth-child(2){left:20%;transition-delay:.05s}.loader-curtain:nth-child(3){left:40%;transition-delay:.1s}.loader-curtain:nth-child(4){left:60%;transition-delay:.15s}.loader-curtain:nth-child(5){left:80%;transition-delay:.2s}
+.loader-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(circle at center,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(circle at center,#000 20%,transparent 75%)}
+.loader-body{position:relative;width:min(900px,100% - 40px);text-align:center}
+.loader svg{width:100%;height:auto;overflow:visible}
+.loader-base,.loader-fill{font-family:var(--display);font-size:200px;letter-spacing:8px}
+.loader-base{fill:none;stroke:rgba(255,255,255,.22);stroke-width:1.5}
+.loader-fill{fill:url(#lg)}
+.loader-roles{height:22px;margin-top:8px;font:700 13px/22px var(--mono);letter-spacing:.24em;color:var(--cobalt)}
+.loader-roles span{display:block;transition:opacity .3s,transform .3s}
+.loader-roles span.swap{opacity:0;transform:translateY(8px)}
+.loader-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:34px;font:500 12px var(--mono);letter-spacing:.12em;color:#B9B5AE;text-align:left}
+.loader-meta b{font-size:34px;color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
+.loader{--load-brightness:.35}
+.loader-body{filter:brightness(var(--load-brightness));transition:filter .12s linear}
+.loader-grid{opacity:calc(.25 + var(--load-brightness) * .75)}
+.loader-ring-wrap{display:flex;justify-content:center;margin-top:26px}
+.loader-ring-box{position:relative;width:132px;height:132px}
+.loader-ring-box svg{width:132px;height:132px;transform:rotate(-90deg)}
+.loader-ring-bg{fill:none;stroke:rgba(255,255,255,.14);stroke-width:7}
+.loader-ring{fill:none;stroke:url(#loaderGrad);stroke-width:7;stroke-linecap:round;stroke-dasharray:326.73;stroke-dashoffset:326.73}
+.loader-ring-pct{position:absolute;inset:0;display:grid;place-items:center;font:700 30px var(--mono);color:#fff;font-variant-numeric:tabular-nums}
+.loader-skip{position:absolute;right:24px;top:22px;color:#B9B5AE;font:500 12px var(--mono);letter-spacing:.18em;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:9px 18px}
+.loader-skip:hover{color:#fff;border-color:var(--terra)}
+.loader.exit .loader-curtain{transform:translateY(-101%)}
+.loader.exit .loader-body,.loader.exit .loader-skip,.loader.exit .loader-grid{opacity:0;transition:opacity .25s}
 
-  --text-primary-dark: #141414;
-  --text-muted-light: #666666;
-  --text-subtle: #888888;
-  --text-on-dark-bright: #FFFFFF;
-  --text-on-dark-muted: #6E6E6E;
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto;z-index:100;background:rgba(27,27,27,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
+.nav-inner{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand-logo{font:400 28px var(--display);letter-spacing:.04em}.brand-logo span{color:var(--terra)}
+.nav-links{display:flex;gap:28px;font-size:14px;font-weight:600}
+.nav-links a{color:#C9C5BE;position:relative;padding:6px 0;transition:color .2s}
+.nav-links a::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--terra);transform:scaleX(0);transition:transform .25s var(--ease)}
+.nav-links a:hover,.nav-links a.active{color:#fff}.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.split-cta{display:flex;gap:3px;font:700 12px var(--mono);letter-spacing:.1em}
+.split-cta span{height:40px;display:grid;place-items:center;border-radius:10px;background:var(--terra-ink);transition:background .25s,transform .25s}
+.split-cta-icon{width:40px}.split-cta-text{padding:0 16px}
+.split-cta:hover span{background:var(--cobalt-ink)}.split-cta:hover .split-cta-icon{transform:translateX(-3px)}
+.icon-btn{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;border:1px solid rgba(128,128,128,.3)}
+.hamburger{display:none}
+.backdrop{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:140;opacity:0;pointer-events:none;transition:opacity .3s}
+.backdrop.active{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(300px,84vw);background:var(--dark);color:#fff;z-index:150;padding:80px 28px 28px;display:flex;flex-direction:column;gap:4px;transform:translateX(100%);visibility:hidden;transition:transform .35s var(--ease),visibility .35s;overflow-y:auto}
+.drawer.active{transform:none;visibility:visible}
+.drawer a{font:400 26px var(--display);letter-spacing:.04em;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.drawer-close{position:absolute;top:18px;right:18px}
 
-  --border-subtle: #EAE6DF;
-  --border-input: #E2DDD5;
-  --chip-bg: #F4F1EC;
+/* ---------- hero ---------- */
+.hero-editorial{position:relative;min-height:max(720px,100svh);background:var(--dark);color:#fff;overflow:hidden;display:flex;isolation:isolate}
+.hero-editorial::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.11) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(120deg,#000,transparent 70%);-webkit-mask-image:linear-gradient(120deg,#000,transparent 70%);z-index:-1}
+.hero-stage{width:min(1180px,100% - 40px);margin-inline:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch;padding-top:110px}
+.hero-left-copy{align-self:center;position:relative;z-index:3;padding-bottom:110px}
+.hero-eyebrow{color:var(--terra-2)}
+.hero-display-headline{font:400 clamp(44px,6.2vw,86px)/1.04 var(--display);letter-spacing:.01em;margin:22px 0}
+.bright{color:#fff}.muted{color:#8D8982}
+.hero-sub-bio{max-width:470px;color:#C9C5BE}
+.hero-quick-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.hero-status-pill{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);border-radius:999px;padding:11px 18px;font:500 11px var(--mono);letter-spacing:.1em}
+.hero-status-pill i{width:8px;height:8px;border-radius:50%;background:#3DDC84;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,220,132,.6)}80%,100%{box-shadow:0 0 0 9px rgba(61,220,132,0)}}
+.hero-visual{position:relative;display:flex;align-items:flex-end;justify-content:center;min-height:520px}
+.hero-orb{position:absolute;width:min(440px,90%);aspect-ratio:1;border-radius:50%;bottom:13%;background:radial-gradient(circle at 35% 30%,var(--terra-2),var(--terra) 55%,#8E2E16);box-shadow:0 0 120px rgba(224,90,54,.35)}
+.hero-orb::after{content:'';position:absolute;inset:-26px;border:1px dashed rgba(24,141,251,.55);border-radius:50%;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-portrait-img{position:relative;width:min(470px,100%);height:auto;max-height:calc(100% - 10px);object-fit:contain;object-position:bottom;align-self:flex-end}
+.hero-chip{position:absolute;z-index:4;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 16px 40px rgba(0,0,0,.35);font:700 11px var(--mono);letter-spacing:.08em;white-space:nowrap;animation:float 6s ease-in-out infinite}
+.hero-chip b{color:var(--terra-2);margin-right:6px}
+.hero-chip.c1{left:-4%;top:24%}.hero-chip.c2{right:-1%;bottom:27%;animation-delay:-3s}.hero-chip.c2 b{color:var(--cobalt)}
+@keyframes float{50%{transform:translateY(-10px)}}
+.hero-name-watermark{position:absolute;left:0;right:0;bottom:-.14em;text-align:center;white-space:nowrap;font:400 clamp(60px,17.4vw,290px)/1 var(--display);color:rgba(243, 236, 236, 0.562);z-index:-1;pointer-events:none;user-select:none}
 
-  --radius-card: 18px;
-  --radius-pill: 9999px;
+/* ---------- about bento ---------- */
+.about-overlap-wrap{padding:90px 0 40px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.tile:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(30,20,10,.08);border-color:#CFC6B8}
+.about-card{grid-column:span 4;grid-row:span 3;padding:40px}
+.about-card h2{font:400 clamp(32px,4vw,52px)/1.08 var(--display);text-transform:uppercase;margin:16px 0 20px}
+.about-card p{color:var(--muted);margin-bottom:14px}
+.about-card p strong{color:var(--ink)}
+.about-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.metric-box{grid-column:span 2;display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--dark);color:#fff;border-color:var(--dark)}
+.metric-box strong{font:400 58px/1 var(--display);color:var(--terra-2)}
+.metric-box span{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;text-align:right;color:#C9C5BE}
+.pillar{grid-column:span 2}
+.pillar small{font:700 11px var(--mono);color:var(--cobalt-ink);letter-spacing:.12em}
+.pillar h3{font-size:19px;margin:10px 0 8px}
+.pillar p{font-size:14px;color:var(--muted)}
 
-  --font-display: 'Anton', Impact, sans-serif;
-  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
-}
+/* ---------- section heads ---------- */
+.projects-editorial,.content-sec{padding:90px 0}
+.content-sec.alt{background:var(--paper-2);background-image:radial-gradient(rgba(20,20,20,.07) 1px,transparent 1px);background-size:24px 24px}
+.section-head{margin-bottom:44px;max-width:680px}
+.section-head h2,.projects-header-row h2{font:400 clamp(36px,5vw,64px)/1.05 var(--display);text-transform:uppercase;margin:12px 0}
+.section-head p{color:var(--muted)}
+.projects-header-row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:13px;font-weight:700;transition:.2s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; overflow-x: hidden; }
-body {
-  background: var(--bg-light-canvas);
-  color: var(--text-primary-dark);
-  font-family: var(--font-sans);
-  line-height: 1.6;
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-}
-img { max-width: 100%; display: block; }
-a { color: inherit; }
-:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 3px; border-radius: 6px; }
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.skip-link {
-  position: fixed; top: -60px; left: 16px; z-index: 3000;
-  background: var(--accent-primary); color: #FFFFFF;
-  padding: 10px 16px; border-radius: 10px; font-weight: 700; text-decoration: none;
-  transition: top .2s;
-}
-.skip-link:focus { top: 12px; }
-.container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-.ic { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+/* ---------- project detail panels (case study page) ---------- */
+.agents{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.agents li{font-size:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);border-radius:8px;padding:6px 10px;color:#fff}
+.panel{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px;margin-top:14px}
+.panel h4{font:700 11px var(--mono);letter-spacing:.1em;color:#B9B5AE;text-transform:uppercase;margin-bottom:12px;overflow-wrap:anywhere}
+.pipeline{display:grid;grid-template-columns:1fr 20px 1fr 20px 1fr;align-items:center;text-align:center}
+.stage{border-radius:10px;padding:12px 4px;font:700 12px var(--mono);color:#141414}
+.stage.bronze{background:#D08A4C}.stage.silver{background:#C3CCD8}.stage.gold{background:#F4B63F}
+.flow{height:2px;background:repeating-linear-gradient(90deg,var(--cobalt) 0 5px,transparent 5px 9px);background-size:18px 2px;animation:flow .8s linear infinite}
+@keyframes flow{to{background-position:18px 0}}
+.schema{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.schema span{font:500 11px var(--mono);text-align:center;border:1px solid rgba(24,141,251,.45);border-radius:8px;padding:8px 4px;overflow-wrap:anywhere;color:#fff}
+.schema span.fact{background:var(--cobalt-ink);border-color:var(--cobalt-ink);font-weight:700}
+.note{font:500 10px var(--mono);color:#8D8982;margin-top:10px}
 
-/* Consistent Section Headers */
-.section-head { text-align: center; max-width: 720px; margin: 0 auto 52px; }
-.section-head h2 {
-  font-family: var(--font-display);
-  font-size: clamp(2.2rem, 5vw, 3.4rem);
-  font-weight: 400;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
-  line-height: 1.05;
-  color: var(--text-primary-dark);
-  margin-bottom: 12px;
-}
-.section-head p { color: var(--text-muted-light); font-size: clamp(.95rem, 1.6vw, 1.05rem); }
-.eyebrow {
-  display: inline-flex; align-items: center; gap: 8px;
-  font: 600 .74rem var(--font-mono); letter-spacing: .16em;
-  text-transform: uppercase; color: var(--accent-primary); margin-bottom: 12px;
-}
-.eyebrow::before {
-  content: ''; width: 6px; height: 6px; background: var(--accent-primary); display: inline-block;
-}
-section.content-sec { padding: 96px 0; border-top: 1px solid var(--border-subtle); background: var(--bg-light-canvas); }
-section.content-sec.alt { background: var(--bg-light-alt); }
+/* ---------- project cards ---------- */
+.split-project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.split-project-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s,opacity .7s}
+.js .split-project-card.reveal.in-view:hover,.split-project-card:hover{transform:translateY(-7px);border-color:var(--accent);box-shadow:0 24px 54px color-mix(in srgb,var(--accent) 22%,transparent)}
+.preview{position:relative;height:160px;background:#1C1C1C;overflow:hidden;flex:none}
+.preview svg{width:100%;height:100%;display:block;transition:transform .5s var(--ease)}
+.split-project-card:hover .preview svg{transform:scale(1.04)}
+.split-card-cat{position:absolute;left:10px;top:10px;font:700 9px var(--mono);letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.94);color:var(--ink);border-radius:999px;padding:5px 9px;max-width:calc(100% - 20px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.split-card-info{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.split-card-info h3{font-size:17px;font-weight:800;line-height:1.25}
+.card-tag{font:500 11px var(--mono);color:var(--muted);margin-top:4px}
+.split-card-info p.sum{font-size:13px;line-height:1.55;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tech-badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tech-badges span{width:28px;height:28px;flex:none;border-radius:8px;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
+.tech-badges img{width:16px;height:16px;object-fit:contain}
+.card-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--line)}
+.case-study-link{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:13px;color:var(--terra-ink)}
+.case-study-link .ic{transition:transform .25s}.case-study-link:hover .ic{transform:translateX(4px)}
+.card-links{display:flex;gap:8px}
+.card-links a{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:5px 9px;transition:.2s}
+.card-links a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.card-links .ic{width:14px;height:14px}
 
-/* Buttons */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  padding: 13px 26px; border-radius: var(--radius-pill);
-  font: 600 .88rem var(--font-sans); text-decoration: none; cursor: pointer;
-  border: 1.5px solid transparent;
-  transition: transform .25s var(--ease), background .25s, color .25s, border-color .25s, box-shadow .25s;
-  touch-action: manipulation;
-}
-.btn-primary { background: var(--accent-primary); color: #FFFFFF; border-color: var(--accent-primary); }
-.btn-primary:hover {
-  background: var(--accent-primary-hover); border-color: var(--accent-primary-hover);
-  transform: translateY(-2px); box-shadow: 0 12px 26px rgba(224, 90, 54, 0.25);
-}
-.btn-outline-accent { background: transparent; color: var(--accent-primary); border-color: var(--accent-primary); }
-.btn-outline-accent:hover { background: var(--accent-primary); color: #FFFFFF; transform: translateY(-2px); }
-.btn-cobalt { background: var(--accent-secondary); color: #FFFFFF; border-color: var(--accent-secondary); }
-.btn-cobalt:hover {
-  background: var(--accent-secondary-hover); border-color: var(--accent-secondary-hover);
-  transform: translateY(-2px); box-shadow: 0 10px 24px rgba(24, 141, 251, 0.25);
-}
-.btn:disabled { opacity: .6; cursor: wait; transform: none; }
+/* ---------- experience ---------- */
+.exp-stack{display:grid;gap:18px;position:relative;padding-left:30px}
+.exp-stack::before{content:'';position:absolute;left:5px;top:12px;bottom:12px;width:2px;background:linear-gradient(var(--terra),var(--cobalt))}
+.exp-row{display:grid;grid-template-columns:200px 1fr auto;gap:28px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;position:relative}
+.exp-row::before{content:'';position:absolute;left:-31px;top:36px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--terra)}
+.exp-role{font-weight:800;line-height:1.35}
+.exp-org{font-size:17px;margin-bottom:10px}
+.exp-list li{position:relative;padding-left:18px;font-size:14.5px;color:var(--muted);margin-bottom:6px}
+.exp-list li::before{content:'';position:absolute;left:0;top:.7em;width:7px;height:2px;background:var(--terra)}
+.exp-docs{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.exp-doc-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:13px;font-weight:700;transition:.2s}
+.exp-doc-btn:hover{border-color:var(--cobalt);color:var(--cobalt-ink);transform:translateY(-2px)}
+.exp-date{font:700 12px var(--mono);white-space:nowrap;color:var(--terra-ink)}
 
-/* Scroll reveal */
-.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
-.js .reveal.in-view { opacity: 1; transform: none; }
+/* ---------- skills ---------- */
+#skillGroups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.skill-group{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.skill-group.wide{grid-column:1/-1}
+.skill-group.feature{background:var(--dark);color:#fff;border-color:var(--dark)}
+.skill-group h3{font:700 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:10px}
+.skill-node{border:1px solid var(--line);border-radius:16px;padding:16px 8px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;font-size:12px;font-weight:700;line-height:1.35;background:var(--paper);color:var(--ink)}
+.js .skill-node.reveal.in-view:hover{transform:translateY(-5px);border-color:var(--terra);box-shadow:0 12px 24px rgba(224,90,54,.16)}
+.skill-icon{width:48px;height:48px;border-radius:13px;background:#fff;display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.07)}
 
-/* =========================================================
-   PRELOADER
-========================================================= */
-.loader {
-  position: fixed; inset: 0; z-index: 99999;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
-  background: #1C1C1C; color: #FFFFFF; font-family: var(--font-mono);
-  transition: opacity .5s ease, visibility .5s;
-}
-.loader.exit { opacity: 0; visibility: hidden; pointer-events: none; }
-.loader svg { width: min(80vw, 460px); height: auto; overflow: visible; }
-.loader-base, .loader-fill { font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: 170px; letter-spacing: 6px; }
-.loader-base { fill: transparent; stroke: rgba(255, 255, 255, .35); stroke-width: 2px; }
-.loader-fill { fill: url(#lg); }
-.loader-meta { display: flex; gap: 18px; align-items: center; font-size: .72rem; letter-spacing: .18em; color: rgba(255, 255, 255, .65); }
-.loader-meta b { color: var(--accent-primary); font-weight: 600; min-width: 64px; text-align: right; }
-.loader-bar { position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: linear-gradient(90deg, var(--accent-primary), #FF8E6E); }
-noscript .loader { display: none; }
+/* ---------- CTA, credentials, education ---------- */
+.mid-cta-banner{background:var(--dark);color:#fff;text-align:center;padding:90px 0;background-image:radial-gradient(circle at 15% 0,rgba(224,90,54,.28),transparent 45%),radial-gradient(circle at 85% 100%,rgba(24,141,251,.24),transparent 45%)}
+.mid-cta-banner h2{font:400 clamp(32px,4.6vw,58px)/1.12 var(--display);text-transform:uppercase}
+.mid-cta-banner p{color:#C9C5BE;margin:18px auto 28px;max-width:560px}
+.cred-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.cred-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.js .cred-card.reveal.in-view:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(30,20,10,.09);border-color:var(--terra)}
+.cred-tag{font:700 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cobalt-ink)}
+.cred-title{font-size:19px;margin:12px 0 8px}
+.cred-issuer{font-size:14px;color:var(--muted)}
+.score{display:inline-block;margin-left:6px;background:var(--paper-2);color:var(--ink);border-radius:6px;padding:1px 8px;font:700 12px var(--mono)}
+.cred-link{font-weight:800;font-size:13px;color:var(--terra-ink)}.cred-link:hover{text-decoration:underline}
+.acad-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px}
+.stat-tile{background:var(--dark);color:#fff;border-radius:20px;padding:24px}
+.stat-tile strong{display:block;font:400 48px/1.1 var(--display);color:var(--terra-2)}
+.stat-tile small{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.acad-box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:12px 28px}
+.acad-row{display:grid;grid-template-columns:210px 1fr 90px;gap:20px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.acad-row:last-child{border:0}
+.acad-sem strong{display:block;font-size:14px}.acad-sem small{font:400 11px var(--mono);color:var(--muted)}
+.bar{height:10px;background:var(--paper-2);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);border-radius:9px;transition:width 1.3s var(--ease)}
+.js .acad-box:not(.in-view) .bar i{width:0!important}
+.acad-row.best .bar i{background:linear-gradient(90deg,var(--terra),var(--cobalt))}
+.acad-val{font:700 16px var(--mono);text-align:right}.acad-val small{font-weight:400;color:var(--muted);font-size:11px}
 
-/* =========================================================
-   HEADER (DARK EDITORIAL BAR)
-========================================================= */
-header {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-  background: rgba(28, 28, 28, 0.92);
-  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-}
-.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 74px; }
-.brand-logo {
-  text-decoration: none; font: 400 1.85rem var(--font-display);
-  letter-spacing: 0.03em; color: #FFFFFF; display: inline-flex; align-items: baseline;
-}
-.brand-logo span { color: var(--accent-primary); }
-.nav-links { display: flex; gap: 28px; }
-.nav-links a {
-  text-decoration: none; color: #CCCCCC; font-size: .76rem; font-weight: 600;
-  letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 0; position: relative;
-  transition: color .2s;
-}
-.nav-links a:hover, .nav-links a.active { color: #FFFFFF; }
-.nav-links a.active::after {
-  content: ''; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px;
-  background: var(--accent-primary); border-radius: 2px;
-}
-.nav-actions { display: flex; align-items: center; gap: 12px; }
+/* ---------- contact + footer ---------- */
+.contact-wrapper-section{padding-top:90px;position:relative;z-index:2;background:linear-gradient(var(--paper) 0 72%,var(--dark) 72%)}
+.discuss-project-card{display:grid;grid-template-columns:1fr 1fr;gap:56px;background:#fff;border:1px solid var(--line);border-radius:30px;padding:52px;box-shadow:0 34px 80px rgba(0,0,0,.16)}
+.discuss-left h2{font:400 clamp(34px,4vw,52px)/1.08 var(--display);text-transform:uppercase;margin-bottom:16px}
+.discuss-left>p,.discuss-right>p{color:var(--muted)}
+.info-stack{display:grid;gap:10px;margin:28px 0}
+.picto-info-item{display:flex;gap:14px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:16px;transition:.25s;min-width:0}
+a.picto-info-item:hover{border-color:var(--terra);transform:translateX(5px)}
+.picto-icon-box{width:46px;height:46px;border-radius:12px;background:var(--dark);color:#fff;display:grid;place-items:center;flex:none}
+.picto-info-item small{display:block;font:500 11px var(--mono);color:var(--muted)}
+.picto-info-item strong{font-size:14px;overflow-wrap:anywhere}
+.picto-socials{display:flex;gap:10px}
+.picto-social-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.25s}
+.picto-social-btn.active,.picto-social-btn:hover{background:var(--terra-ink);color:#fff;border-color:var(--terra-ink)}
+.picto-social-btn:hover{transform:translateY(-3px)}
+.underline-form{margin-top:18px;display:grid;gap:8px}
+.u-input{width:100%;border:0;border-bottom:1.5px solid var(--line);background:transparent;padding:14px 0;outline:0;transition:border-color .25s;resize:vertical}
+.u-input:focus{border-color:var(--terra);box-shadow:0 1px 0 var(--terra)}
+.form-split-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.form-submit-btn{justify-self:start;margin-top:16px;display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:999px;padding:15px 30px;font-weight:800;transition:.25s}
+.form-submit-btn:hover{background:var(--terra-ink);transform:translateY(-2px)}
+.form-submit-btn:disabled{opacity:.6;cursor:wait}
+.form-status{font-size:14px;font-weight:700;min-height:22px}.form-status.ok{color:#14713A}.form-status.err{color:#B3261E}
+.dark-footer{background:var(--dark);color:#fff;padding:70px 0 30px}
+.footer-content{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand-row{display:flex;align-items:center;gap:12px}
+.footer-badge-icon{width:44px;height:44px;border-radius:12px;background:var(--terra-ink);display:grid;place-items:center;font:400 18px var(--display)}
+.footer-nav{display:flex;flex-wrap:wrap;gap:20px;font-size:14px;color:#C9C5BE}.footer-nav a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:24px;font-size:13px;color:#A8A49D}
+.to-top{display:inline-flex;gap:8px;align-items:center}
 
-/* Split Pill "LET'S TALK" CTA from Image 1 */
-.split-cta {
-  display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
-  transition: transform .25s var(--ease);
-}
-.split-cta:hover { transform: translateY(-2px); }
-.split-cta-icon {
-  width: 36px; height: 36px; border-radius: 6px;
-  background: var(--accent-primary); color: #FFFFFF;
-  display: inline-flex; align-items: center; justify-content: center;
-  transition: background .2s;
-}
-.split-cta:hover .split-cta-icon { background: var(--accent-primary-hover); }
-.split-cta-text {
-  height: 36px; padding: 0 16px; border-radius: 6px;
-  background: #262626; border: 1px solid #3A3A3A; color: #FFFFFF;
-  font: 700 .72rem var(--font-sans); letter-spacing: 0.1em; text-transform: uppercase;
-  display: inline-flex; align-items: center;
-}
+/* ---------- modals ---------- */
+.modal-backdrop{position:fixed;inset:0;z-index:250;background:rgba(10,10,10,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:.3s}
+.modal-backdrop.active{opacity:1;visibility:visible}
+.modal{position:relative;width:min(720px,100%);max-height:88vh;overflow-y:auto;background:#fff;border-radius:24px;padding:34px}
+.modal-close{position:absolute;right:16px;top:16px;background:#fff}
+.modal-cat{display:block;font:700 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--terra-ink);padding-right:50px}
+.modal h2{font-size:28px;margin:10px 0 18px;padding-right:40px}
+.modal-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:var(--paper-2);margin-bottom:18px}
+.doc-modal-img{width:100%;max-height:56vh;object-fit:contain;background:var(--paper-2);border-radius:14px;min-height:120px}
+.modal-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 
-.icon-btn {
-  width: 38px; height: 38px; border-radius: 8px;
-  background: #262626; border: 1px solid #3A3A3A; color: #FFFFFF;
-  display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
-}
-.hamburger { display: none; }
-.drawer {
-  position: fixed; top: 0; right: -100%; width: min(85vw, 320px); height: 100dvh;
-  background: #1C1C1C; color: #FFFFFF; z-index: 1005; padding: 80px 24px 24px;
-  display: flex; flex-direction: column; gap: 6px;
-  box-shadow: -10px 0 35px rgba(0, 0, 0, .45);
-  transition: right .35s var(--ease), visibility .35s; visibility: hidden; overflow-y: auto;
-}
-.drawer.active { right: 0; visibility: visible; }
-.drawer a {
-  text-decoration: none; font-weight: 600; font-size: .95rem; letter-spacing: 0.08em;
-  text-transform: uppercase; padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-.drawer .drawer-close { position: absolute; top: 16px; right: 16px; }
-.backdrop {
-  position: fixed; inset: 0; background: rgba(0, 0, 0, .65); backdrop-filter: blur(4px);
-  z-index: 1004; opacity: 0; visibility: hidden; transition: .3s;
-}
-.backdrop.active { opacity: 1; visibility: visible; }
-/* =========================================================
-   SECTION A: DARK EDITORIAL HERO (PORTIX-STYLE)
-   layer order: orb (1) < name (2) < portrait (3) < chips/badge (4+)
-========================================================= */
-.hero-editorial {
-  position: relative;
-  background: #1B1B1B;
-  color: #FFFFFF;
-  padding: 74px 0 0;
-  min-height: 780px;
-  overflow: hidden;
-  isolation: isolate;
-}
-.hero-editorial::before {
-  content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none;
-  background:
-    radial-gradient(900px 500px at 78% 40%, rgba(224, 90, 54, 0.14), transparent 70%),
-    radial-gradient(600px 400px at 10% 90%, rgba(24, 141, 251, 0.07), transparent 70%);
-}
-.hero-stage {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  max-width: 1220px;
-  height: 706px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
+.preview .card-img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s var(--ease)}
+.split-project-card:hover .preview .card-img{transform:scale(1.04)}
+.preview-fallback{position:absolute;inset:0}
+.preview-fallback svg{width:100%;height:100%}
 
-/* ---------- Left copy ---------- */
-.hero-left-copy {
-  position: absolute;
-  left: 24px;
-  top: 96px;
-  max-width: 560px;
-  z-index: 6;
-}
-.hero-eyebrow {
-  display: inline-flex; align-items: center; gap: 8px;
-  font: 600 .72rem var(--font-sans);
-  letter-spacing: 0.16em; text-transform: uppercase;
-  color: #D4D4D4; margin-bottom: 16px;
-}
-.hero-eyebrow::before {
-  content: ''; width: 6px; height: 6px;
-  background: var(--accent-primary); display: inline-block;
-}
-.hero-display-headline {
-  font-family: var(--font-display);
-  font-size: clamp(2.8rem, 5.2vw, 4.7rem);
-  font-weight: 400; line-height: 0.96; letter-spacing: 0.01em;
-  text-transform: uppercase; margin-bottom: 22px;
-}
-.hero-display-headline .bright { color: #FFFFFF; }
-.hero-display-headline .muted  { color: #6E6E6E; }
-.hero-sub-bio {
-  color: #A3A3A3; font-size: .95rem; max-width: 430px;
-  line-height: 1.65; margin-bottom: 24px;
-}
-.hero-quick-links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.hero-status-pill {
-  display: inline-flex; align-items: center; gap: 8px;
-  font: 600 .68rem var(--font-mono); letter-spacing: .08em; color: #CCCCCC;
-  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
-  padding: 7px 14px; border-radius: var(--radius-pill);
-}
-.hero-status-pill i {
-  width: 7px; height: 7px; border-radius: 50%; background: #22c55e;
-  animation: statusPulse 2s infinite;
-}
-@keyframes statusPulse {
-  0%   { box-shadow: 0 0 0 0 rgba(34,197,94,.55); }
-  70%  { box-shadow: 0 0 0 8px rgba(34,197,94,0); }
-  100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
-}
+/* ---------- case study page (same-tab full-page view: #case-study/<id>) ---------- */
+#caseStudyPage{display:none}
+html.case-mode #caseStudyPage{display:block}
+html.case-mode main,html.case-mode footer,html.case-mode header,html.case-mode .progress,html.case-mode .drawer,html.case-mode .backdrop,html.case-mode .skip-link,html.case-mode .loader{display:none!important}
+.case-page{background:var(--paper);min-height:100svh}
+.case-topbar{position:sticky;top:0;z-index:300;background:rgba(27,27,27,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.case-topbar .container{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px}
+.case-back{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:15px;color:#1B1B1B;background:#fff;border:2px solid #fff;border-radius:999px;padding:11px 20px;transition:.2s;white-space:nowrap}
+.case-back:hover{background:var(--terra);border-color:var(--terra);color:#fff;transform:translateX(-2px)}
+.case-topbar-meta{font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#B9B5AE;text-align:right}
+.case-hero{background:var(--dark);color:#fff;padding:64px 0 72px;position:relative;overflow:hidden;background-image:radial-gradient(circle at 8% 0,rgba(224,90,54,.32),transparent 46%),radial-gradient(circle at 94% 110%,rgba(24,141,251,.30),transparent 46%),linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:auto,auto,72px 72px,72px 72px}
+.case-cat-pill{display:inline-flex;align-items:center;gap:8px;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(224,90,54,.18);border:1px solid rgba(255,154,123,.55);border-radius:999px;padding:8px 14px}
+.case-hero h1{font:400 clamp(40px,6.4vw,82px)/1.03 var(--display);text-transform:uppercase;letter-spacing:.01em;margin:20px 0 12px;max-width:940px}
+.case-tag{font:500 13px var(--mono);color:#6CB8FF;margin-bottom:18px}
+.case-sum{color:#D8D3CA;max-width:780px;font-size:18px;line-height:1.65}
+.case-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.case-body{padding:54px 0 84px}
+.case-layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:34px;align-items:start}
+.case-rail{position:sticky;top:92px;display:flex;flex-direction:column;gap:18px}
+.case-rail-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 14px 36px rgba(30,20,10,.05)}
+.case-rail-card.dark{background:var(--dark);color:#fff;border-color:var(--dark)}
+.case-rail-card h3{font:700 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--terra-ink);margin-bottom:14px}
+.case-rail-card.dark h3{color:var(--terra-2)}
+.case-meta{display:flex;flex-direction:column;gap:12px;font-size:14px}
+.case-meta div{display:flex;flex-direction:column;gap:2px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.case-meta div:last-child{border-bottom:0;padding-bottom:0}
+.case-meta dt{font:700 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.case-meta dd{font-weight:700;overflow-wrap:anywhere}
+.case-rail .case-back{justify-content:center;width:100%;background:var(--dark);border-color:var(--dark);color:#fff}
+.case-rail .case-back:hover{background:var(--terra);border-color:var(--terra)}
+.case-tech{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.case-tech-item{display:inline-flex;align-items:center;gap:8px;flex:0 1 auto;max-width:100%;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 12px 7px 8px;font-size:13px;font-weight:700;line-height:1.25}
+.case-tech-item img{width:20px;height:20px;flex:none;object-fit:contain}
+.case-tech-item span{overflow-wrap:anywhere}
+.case-content{display:flex;flex-direction:column;gap:18px;min-width:0}
+.case-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px 32px;box-shadow:0 14px 36px rgba(30,20,10,.04)}
+.case-card.dark{background:var(--dark);color:#fff;border-color:var(--dark)}
+.case-card-head{display:flex;align-items:baseline;gap:14px;margin-bottom:16px}
+.case-num{font:700 12px var(--mono);color:var(--terra-ink);letter-spacing:.1em;flex:none}
+.case-card.dark .case-num{color:var(--terra-2)}
+.case-card h2{font:400 28px/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.case-card p{color:var(--muted);margin-bottom:12px;line-height:1.7}
+.case-card p:last-child{margin-bottom:0}
+.case-card.dark p{color:#C9C5BE}
+.case-card ul{display:flex;flex-direction:column;gap:10px}
+.case-card li{position:relative;padding-left:22px;color:var(--muted);font-size:15px;line-height:1.65}
+.case-card.dark li{color:#C9C5BE}
+.case-card li::before{content:'';position:absolute;left:0;top:.72em;width:9px;height:2px;background:var(--terra)}
+.case-card code{font:600 13px var(--mono);background:var(--paper-2);border-radius:6px;padding:1px 7px;overflow-wrap:anywhere}
+.case-card.dark code{background:rgba(255,255,255,.1);color:#fff}
+.case-quote{border-left:3px solid var(--cobalt);padding:6px 0 6px 16px;margin:10px 0;color:var(--ink);font-weight:600}
+.case-bottom-back{margin-top:8px;background:var(--dark);color:#fff;border-radius:22px;padding:30px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.case-bottom-back strong{font:400 26px var(--display);text-transform:uppercase;letter-spacing:.02em}
+.case-bottom-back p{color:#B9B5AE;font-size:14px;margin-top:4px}
+.case-notfound{padding:110px 0;text-align:center}
+.case-notfound h1{font:400 clamp(36px,6vw,64px) var(--display);text-transform:uppercase;margin-bottom:16px}
+@media (max-width:980px){.case-layout{grid-template-columns:minmax(0,1fr)}.case-rail{position:static}.case-hero{padding:48px 0 56px}}
+@media (max-width:640px){.case-topbar-meta{display:none}.case-back{font-size:14px;padding:10px 16px}.case-card{padding:24px 20px}.case-bottom-back{padding:24px 20px}.case-sum{font-size:16px}}
 
-/* ---------- Visual stack: orb + portrait + badge ---------- */
-.hero-visual {
-  position: absolute;
-  right: 40px;
-  bottom: 0;
-  width: 560px;
-  height: 100%;
-  z-index: 3;
-  animation: heroRise .9s var(--ease) both;
-}
-@keyframes heroRise {
-  from { opacity: 0; transform: translateY(40px); }
-  to   { opacity: 1; transform: none; }
-}
-
-/* Terracotta gradient circle */
-.hero-orb {
-  position: absolute;
-  top: 70px; left: 50%;
-  width: 450px; height: 450px;
-  margin-left: -225px;
-  border-radius: 50%;
-  z-index: 1;
-  background: radial-gradient(circle at 50% 45%, rgba(224, 90, 54, 0.28) 0%, rgba(224, 90, 54, 0.08) 55%, transparent 75%);
-  box-shadow: none;
-  animation: orbFloat 7s ease-in-out infinite;
-}
-
-/* Keep your portrait 100% solid, natural, and sharp */
-.hero-portrait-img {
-  position: absolute;
-  bottom: 0; left: 50%;
-  transform: translateX(-50%);
-  height: 610px; width: auto; max-width: none;
-  z-index: 4; /* Above both the orb (1) and the name watermark (2) */
-  object-fit: contain;
-  mix-blend-mode: normal !important;
-  opacity: 1 !important;
-  filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.55));
-}
-.hero-orb::after {
-  content: ''; position: absolute; inset: -22px; border-radius: 50%;
-  border: 1px dashed rgba(224, 90, 54, 0.4);
-  animation: ringSpin 40s linear infinite;
-}
-@keyframes orbFloat {
-  0%, 100% { transform: translateY(0); }
-  50%      { transform: translateY(-12px); }
-}
-@keyframes ringSpin { to { transform: rotate(360deg); } }
-
-/* Floating glass chips */
-.hero-chip {
-  position: absolute; z-index: 5;
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 9px 14px; border-radius: var(--radius-pill);
-  background: rgba(255,255,255,0.1);
-  border: 1px solid rgba(255,255,255,0.18);
-  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-  font: 600 .68rem var(--font-mono); letter-spacing: .08em; color: #FFFFFF;
-  box-shadow: 0 10px 30px rgba(0,0,0,.3);
-  animation: chipFloat 5s ease-in-out infinite;
-}
-.hero-chip b { color: #FF8E6E; font-weight: 600; }
-.hero-chip.c1 { top: 120px; right: -10px; }
-.hero-chip.c2 { top: 300px; left: -26px; animation-delay: -2.5s; }
-@keyframes chipFloat {
-  0%, 100% { transform: translateY(0); }
-  50%      { transform: translateY(-9px); }
-}
-
-/* "HIRE ME NOW" circle badge */
-.hire-circle-badge {
-  position: absolute; z-index: 6;
-  left: -30px; bottom: 74px;
-  width: 112px; height: 112px; border-radius: 50%;
-  background: var(--accent-primary); color: #FFFFFF;
-  display: flex; align-items: center; justify-content: center; text-align: center;
-  font: 800 .72rem var(--font-sans); letter-spacing: .06em; line-height: 1.25;
-  text-decoration: none; text-transform: uppercase;
-  box-shadow: 0 14px 34px rgba(224, 90, 54, 0.45);
-  transition: transform .3s var(--ease), background .25s;
-}
-.hire-circle-badge::before {
-  content: ''; position: absolute; inset: -9px; border-radius: 50%;
-  border: 1.5px solid rgba(224, 90, 54, 0.55);
-  animation: badgePulse 2.2s ease-out infinite;
-}
-.hire-circle-badge:hover { background: var(--accent-primary-hover); transform: scale(1.08) rotate(-6deg); }
-@keyframes badgePulse {
-  0%   { transform: scale(.9); opacity: 1; }
-  100% { transform: scale(1.3); opacity: 0; }
-}
-
-/* Giant name: BEHIND the portrait, like the reference */
-.hero-name-watermark {
-  position: absolute;
-  left: 0; right: 0; bottom: -14px;
-  z-index: 2;
-  text-align: center;
-  font-family: var(--font-display);
-  font-size: clamp(4.5rem, 13.8vw, 12.6rem);
-  font-weight: 400; line-height: 0.84; letter-spacing: 0.02em;
-  text-transform: uppercase; color: #FFFFFF;
-  white-space: nowrap; pointer-events: none; user-select: none;
-}
-
-/* ---------- Hero responsive (#home prefix beats older rules lower in the file) ---------- */
-@media (max-width: 1100px) {
-  #home .hero-visual { right: 0; width: 500px; }
-  #home .hero-orb { width: 400px; height: 400px; margin-left: -200px; }
-  #home .hero-portrait-img { height: 560px; }
-}
-@media (max-width: 900px) {
-  #home .hero-chip { display: none; }
-  #home .hero-left-copy { max-width: 420px; }
-}
-@media (max-width: 768px) {
-  .nav-links, .split-cta { display: none; }
-  .hamburger { display: inline-flex; }
-  #home.hero-editorial { padding-top: 96px; min-height: auto; }
-  #home .hero-stage { height: auto; display: flex; flex-direction: column; }
-  #home .hero-left-copy { position: relative; left: auto; top: auto; max-width: none; padding-bottom: 12px; }
-  #home .hero-visual {
-    position: relative; right: auto; bottom: auto;
-    width: 100%; height: 440px; animation: none;
-  }
-  /* circle + all hero animation off on mobile */
-  #home .hero-orb { display: none !important; animation: none !important; }
-  #home .hero-chip { display: none !important; }
-  #home .hero-portrait-img { height: 430px; }
-  #home .hire-circle-badge { width: 84px; height: 84px; font-size: .6rem; left: 8px; bottom: 56px; }
-  #home .hire-circle-badge::before { animation: none; }
-  #home .hero-name-watermark { font-size: clamp(3.3rem, 14.5vw, 5.4rem); bottom: -4px; }
-}
-
-  /* =========================================================
-   ABOUT OVERLAP CARD (PICTO HARMONIZATION)
-========================================================= */
-.about-overlap-wrap {
-  position: relative;
-  z-index: 10;
-  margin-top: 0;
-  padding: 64px 0 32px;
-  background: var(--bg-light-canvas);
-}
-.about-card {
-  background: var(--bg-card-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: 24px;
-  padding: clamp(28px, 4.5vw, 52px);
-  box-shadow: 0 24px 60px rgba(20, 20, 20, 0.05);
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 40px;
-  align-items: center;
-}
-.about-card h2 {
-  font-family: var(--font-display);
-  font-size: clamp(1.9rem, 3.6vw, 2.7rem);
-  font-weight: 400;
-  text-transform: uppercase;
-  line-height: 1.08;
-  margin-bottom: 14px;
-}
-.about-card p { color: var(--text-muted-light); font-size: .96rem; margin-bottom: 24px; }
-.about-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.about-metrics {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
-}
-.metric-box {
-  background: var(--bg-light-canvas); border: 1px solid var(--border-subtle);
-  border-radius: 16px; padding: 20px 14px; text-align: center;
-}
-.metric-box strong {
-  display: block; font-family: var(--font-display); font-size: 2.1rem;
-  font-weight: 400; color: var(--accent-primary); line-height: 1.1; margin-bottom: 4px;
-}
-.metric-box span { font-size: .76rem; font-weight: 600; color: var(--text-muted-light); }
-
-/* =========================================================
-   SECTION B: "TAKE A LOOK AT MY RECENT PROJECT" (IMAGE 2 SPEC)
-========================================================= */
-.projects-editorial {
-  padding: 96px 0;
-  background: var(--bg-light-canvas);
-  border-top: 1px solid var(--border-subtle);
-}
-.projects-header-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 24px;
-  margin-bottom: 40px;
-  flex-wrap: wrap;
-}
-.projects-header-row h2 {
-  font-family: var(--font-display);
-  font-size: clamp(2.3rem, 4.4vw, 3.6rem);
-  font-weight: 400;
-  line-height: 1.02;
-  text-transform: uppercase;
-  color: var(--text-primary-dark);
-}
-
-/* Filter Chips */
-.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
-.chip {
-  font: 600 .8rem var(--font-sans); padding: 8px 18px; border-radius: var(--radius-pill);
-  border: 1px solid var(--border-subtle); background: #FFFFFF;
-  color: var(--text-muted-light); cursor: pointer; transition: .2s;
-}
-.chip:hover { border-color: var(--accent-primary); color: var(--accent-primary); }
-.chip[aria-pressed="true"] {
-  background: var(--accent-primary); color: #FFFFFF; border-color: var(--accent-primary);
-}
-
-/* 2-Column Horizontal Split-Card Grid (Image 2 Layout) */
-.split-project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
-}
-.split-project-card {
-  background: var(--bg-card-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-card);
-  padding: 24px;
-  display: grid;
-  grid-template-columns: 1fr 1.15fr;
-  align-items: center;
-  gap: 20px;
-  transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s;
-}
-.split-project-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 18px 40px rgba(20, 20, 20, 0.07);
-  border-color: #D8D1C7;
-}
-.split-card-info {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  height: 100%;
-  padding: 4px 0;
-}
-.split-card-cat {
-  font: 600 .68rem var(--font-mono);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--accent-primary);
-  margin-bottom: 6px;
-}
-.split-card-info h3 {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--text-primary-dark);
-  line-height: 1.25;
-  margin-bottom: 10px;
-}
-.split-card-info p {
-  font-size: .84rem;
-  color: var(--text-muted-light);
-  line-height: 1.55;
-  margin-bottom: 18px;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-.case-study-link {
-  all: unset;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: .86rem;
-  font-weight: 700;
-  color: var(--text-primary-dark);
-  margin-top: auto;
-  transition: color .2s;
-}
-.case-study-link svg { transition: transform .25s var(--ease); }
-.split-project-card:hover .case-study-link { color: var(--accent-primary); }
-.split-project-card:hover .case-study-link svg { transform: translateX(4px); }
-
-/* Right Column: Layered Dual-Screen Mockup Frame */
-.layered-mockup-stage {
-  position: relative;
-  aspect-ratio: 4 / 3;
-  border-radius: 12px;
-  background: #F1EFEA;
-  overflow: hidden;
-  padding: 12px;
-  display: flex;
-  align-items: center;
-}
-.mockup-back {
-  position: absolute;
-  right: 8px;
-  top: 10px;
-  width: 62%;
-  height: 82%;
-  border-radius: 8px;
-  object-fit: cover;
-  object-position: right center;
-  filter: saturate(.85) brightness(.97);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-  opacity: 0.9;
-  transform: rotate(2deg);
-  transition: transform .35s var(--ease);
-}
-.mockup-front {
-  position: relative;
-  z-index: 2;
-  width: 72%;
-  height: 88%;
-  border-radius: 8px;
-  object-fit: cover;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.14);
-  border: 2px solid #FFFFFF;
-  transition: transform .35s var(--ease);
-}
-.split-project-card:hover .mockup-front { transform: translateY(-3px) scale(1.02); }
-.split-project-card:hover .mockup-back { transform: rotate(4deg) translateX(3px); }
-
-/* =========================================================
-   EXPERIENCE & WORK PROCESS
-========================================================= */
-.exp-stack { border-top: 1px solid var(--border-subtle); }
-.exp-row {
-  display: grid; grid-template-columns: 1.2fr 1.7fr .8fr;
-  gap: 32px; padding: 34px 0; border-bottom: 1px solid var(--border-subtle); align-items: baseline;
-}
-.exp-role {
-  font: 400 1.45rem var(--font-display); text-transform: uppercase;
-  letter-spacing: 0.01em; line-height: 1.2; color: var(--text-primary-dark);
-}
-.exp-org { font-weight: 700; font-size: 1rem; margin-bottom: 8px; color: var(--text-primary-dark); }
-.exp-list { padding-left: 18px; color: var(--text-muted-light); font-size: .9rem; line-height: 1.65; }
-.exp-list li { margin-bottom: 6px; }
-.exp-date {
-  font: 600 .78rem var(--font-mono); letter-spacing: .08em;
-  text-transform: uppercase; text-align: right; color: var(--accent-primary);
-}
-/* Experience Document Buttons */
-.exp-docs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 14px;
-}
-.exp-doc-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 14px;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-card-surface);
-  color: var(--text-primary-dark);
-  font: 600 .78rem var(--font-sans);
-  cursor: pointer;
-  transition: border-color .2s, background .2s, color .2s, transform .2s var(--ease);
-}
-.exp-doc-btn:hover {
-  border-color: var(--accent-primary);
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
-  transform: translateY(-2px);
-}
-.exp-doc-btn svg {
-  width: 14px;
-  height: 14px;
-  color: var(--accent-primary);
-}
-
-/* Letter Lightbox Modal */
-.doc-modal-box {
-  max-width: 720px;
-  text-align: center;
-}
-.doc-modal-img {
-  width: 100%;
-  max-height: 72dvh;
-  object-fit: contain;
-  border-radius: 12px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-light-canvas);
-  margin: 12px 0 18px;
-}
-
-/* =========================================================
-   SKILLS
-========================================================= */
-.skill-group { margin-bottom: 34px; }
-.skill-group h3 {
-  font: 600 .74rem var(--font-mono); letter-spacing: .16em;
-  text-transform: uppercase; color: var(--accent-primary); margin-bottom: 16px;
-}
-.skill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 18px 12px; }
-.skill-node { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; transition: transform .3s var(--ease); }
-.skill-node.in-view:hover { transform: translateY(-4px); }
-.skill-icon {
-  width: 62px; height: 62px; border-radius: 16px;
-  background: #FFFFFF; border: 1px solid var(--border-subtle);
-  display: flex; align-items: center; justify-content: center; transition: border-color .2s, box-shadow .2s;
-}
-.skill-node:hover .skill-icon { border-color: var(--accent-primary); box-shadow: 0 8px 20px rgba(224, 90, 54, 0.12); }
-.skill-icon img { width: 32px; height: 32px; object-fit: contain; }
-.skill-node span { font-size: .78rem; font-weight: 600; color: var(--text-muted-light); }
-
-/* =========================================================
-   MID-PAGE DARK CTA BANNER (PICTO SECTION HARMONIZATION)
-========================================================= */
-.mid-cta-banner {
-  background: var(--bg-dark-hero);
-  color: #FFFFFF;
-  padding: 76px 24px;
-  text-align: center;
-}
-.mid-cta-banner h2 {
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 4.2vw, 3.2rem);
-  font-weight: 400;
-  text-transform: uppercase;
-  line-height: 1.1;
-  max-width: 680px;
-  margin: 0 auto 14px;
-}
-.mid-cta-banner p {
-  color: #A3A3A3;
-  max-width: 540px;
-  margin: 0 auto 28px;
-  font-size: .96rem;
-}
-
-/* =========================================================
-   CREDENTIALS & ACADEMICS
-========================================================= */
-.cred-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 22px; }
-.cred-card {
-  grid-column: span 2; background: #FFFFFF; border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-card); padding: 26px;
-  display: flex; flex-direction: column; justify-content: space-between; gap: 18px; min-height: 230px;
-  transition: transform .3s var(--ease), box-shadow .3s, border-color .3s;
-}
-.cred-card:nth-child(n+4) { grid-column: span 3; }
-.cred-card:hover { transform: translateY(-4px); border-color: var(--accent-primary); box-shadow: 0 16px 36px rgba(20, 20, 20, 0.06); }
-.cred-tag { font: 600 .72rem var(--font-mono); letter-spacing: .08em; color: var(--accent-primary); text-transform: uppercase; margin-bottom: 10px; }
-.cred-title { font-size: 1.15rem; font-weight: 700; line-height: 1.25; margin-bottom: 8px; }
-.cred-issuer { font-size: .86rem; color: var(--text-muted-light); }
-.score { display: inline-block; font-size: .72rem; font-weight: 700; background: var(--accent-primary-soft); color: var(--accent-primary); padding: 2px 9px; border-radius: 99px; margin-left: 6px; }
-.cred-link { align-self: flex-start; font-size: .86rem; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; color: var(--text-primary-dark); transition: color .2s; }
-.cred-link:hover { color: var(--accent-primary); }
-
-.acad-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 900px; margin: 0 auto 22px; }
-.stat-tile { background: #FFFFFF; border: 1px solid var(--border-subtle); border-radius: 16px; padding: 20px; text-align: center; }
-.stat-tile strong { display: block; font: 400 2rem var(--font-display); letter-spacing: 0.01em; color: var(--text-primary-dark); }
-.stat-tile small { font: 600 .68rem var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted-light); }
-.acad-box { max-width: 900px; margin: 0 auto; background: #FFFFFF; border: 1px solid var(--border-subtle); border-radius: var(--radius-card); padding: 8px 24px; }
-.acad-row { display: grid; grid-template-columns: 200px 1fr 90px; gap: 18px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border-subtle); }
-.acad-row:last-child { border-bottom: 0; }
-.acad-sem strong { display: block; font-size: .95rem; }
-.acad-sem small { color: var(--text-muted-light); font-size: .76rem; }
-.bar { height: 8px; border-radius: 99px; background: var(--chip-bg); overflow: hidden; }
-.bar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--accent-primary), #FF8E6E); }
-.acad-val { text-align: right; font: 400 1.15rem var(--font-display); }
-.acad-val small { color: var(--text-muted-light); font-family: var(--font-sans); font-weight: 500; font-size: .76rem; }
-.acad-row.best .acad-sem strong::after {
-  content: 'Highest'; margin-left: 8px; font: 700 .62rem var(--font-sans);
-  text-transform: uppercase; background: var(--accent-primary); color: #FFFFFF;
-  padding: 2px 8px; border-radius: 99px; vertical-align: middle;
-}
-
-/* =========================================================
-   SECTION C: "LET'S DISCUSS YOUR PROJECT" (PICTO OVERLAP CARD)
-========================================================= */
-.contact-wrapper-section {
-  padding: 80px 0 0;
-  background: var(--bg-light-canvas);
-  border-top: 1px solid var(--border-subtle);
-}
-.discuss-project-card {
-  position: relative;
-  z-index: 15;
-  max-width: 1152px;
-  margin: 0 auto -84px auto;
-  background: var(--bg-card-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: 20px;
-  padding: clamp(28px, 5vw, 56px);
-  box-shadow: 0 24px 60px rgba(20, 20, 20, 0.08);
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 56px;
-}
-
-/* Left Column: Info Rows + Socials */
-.discuss-left h2 {
-  font-size: clamp(1.75rem, 3vw, 2.15rem);
-  font-weight: 800;
-  color: var(--text-primary-dark);
-  line-height: 1.2;
-  margin-bottom: 12px;
-}
-.discuss-left > p {
-  font-size: .92rem;
-  color: var(--text-muted-light);
-  line-height: 1.65;
-  margin-bottom: 28px;
-}
-.info-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-bottom: 32px;
-}
-.picto-info-item {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 16px;
-  border-radius: 12px;
-  text-decoration: none;
-  background: transparent;
-  transition: background .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease);
-}
-.picto-info-item:hover {
-  background: #FFFFFF;
-  box-shadow: 0 12px 28px rgba(20, 20, 20, 0.07);
-  transform: translateY(-2px);
-}
-.picto-icon-box {
-  width: 48px;
-  height: 48px;
-  border-radius: 10px;
-  background: var(--accent-primary-soft);
-  color: var(--accent-primary);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.15rem;
-  flex-shrink: 0;
-  transition: background .25s var(--ease), color .25s var(--ease);
-}
-.picto-info-item:hover .picto-icon-box {
-  background: var(--accent-primary);
-  color: #FFFFFF;
-}
-.picto-info-item small {
-  display: block;
-  font-size: .78rem;
-  color: var(--text-muted-light);
-  margin-bottom: 2px;
-}
-.picto-info-item strong {
-  font-size: .94rem;
-  font-weight: 700;
-  color: var(--text-primary-dark);
-  word-break: break-word;
-}
-
-.picto-socials {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.picto-social-btn {
-  width: 40px;
-  height: 40px;
-  border-radius: 8px;
-  background: transparent;
-  color: var(--accent-primary);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  transition: background .2s, color .2s, transform .2s;
-}
-.picto-social-btn:hover, .picto-social-btn.active {
-  background: var(--accent-primary);
-  color: #FFFFFF;
-  transform: translateY(-2px);
-}
-
-/* Right Column: Minimalist Bottom-Border Form */
-.discuss-right > p {
-  font-size: .92rem;
-  color: var(--text-muted-light);
-  line-height: 1.65;
-  margin-bottom: 24px;
-}
-.underline-form {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-}
-.form-split-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-}
-.u-field-group {
-  display: flex;
-  flex-direction: column;
-}
-.u-input {
-  width: 100%;
-  border: none;
-  border-bottom: 1.5px solid var(--border-input);
-  border-radius: 0;
-  padding: 12px 0;
-  background: transparent;
-  font: inherit;
-  font-size: .92rem;
-  color: var(--text-primary-dark);
-  transition: border-color .2s;
-}
-.u-input::placeholder { color: #8C877E; }
-.u-input:focus {
-  outline: none;
-  border-bottom-color: var(--accent-primary);
-}
-textarea.u-input {
-  resize: vertical;
-  min-height: 84px;
-}
-.form-submit-btn {
-  align-self: flex-start;
-  background: var(--accent-primary);
-  color: #FFFFFF;
-  border: none;
-  border-radius: 8px;
-  padding: 14px 32px;
-  font: 600 .9rem var(--font-sans);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  cursor: pointer;
-  transition: background .25s, transform .25s var(--ease), box-shadow .25s;
-}
-.form-submit-btn:hover {
-  background: var(--accent-primary-hover);
-  transform: translateY(-2px);
-  box-shadow: 0 12px 24px rgba(224, 90, 54, 0.25);
-}
-.form-status { min-height: 1.4em; font-size: .88rem; font-weight: 600; }
-.form-status.ok { color: #15803d; }
-.form-status.err { color: #dc2626; }
-
-/* =========================================================
-   DARK FOOTER (WITH TOP PADDING FOR OVERLAP CARD)
-========================================================= */
-footer.dark-footer {
-  background: var(--bg-dark-hero);
-  color: #D4D4D4;
-  padding: 156px 0 36px;
-}
-.footer-content {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 24px;
-}
-.footer-brand-row {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.footer-badge-icon {
-  width: 40px; height: 40px; border-radius: 50%;
-  background: var(--accent-primary); color: #FFFFFF;
-  font-family: var(--font-display); font-size: 1.2rem;
-  display: inline-flex; align-items: center; justify-content: center;
-}
-.footer-brand h4 { font-size: 1.2rem; color: #FFFFFF; font-weight: 700; }
-.footer-nav { display: flex; flex-wrap: wrap; gap: 22px; }
-.footer-nav a { text-decoration: none; color: #CCCCCC; font-size: .86rem; font-weight: 500; transition: color .2s; }
-.footer-nav a:hover { color: var(--accent-primary); }
-.footer-bottom {
-  margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.1);
-  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
-  font-size: .82rem; color: #8C8C8C;
-}
-.to-top { display: inline-flex; align-items: center; gap: 6px; color: #FFFFFF; text-decoration: none; font-weight: 600; }
-.to-top:hover { color: var(--accent-primary); }
-
-/* =========================================================
-   MODAL
-========================================================= */
-.modal-backdrop {
-  position: fixed; inset: 0; background: rgba(0, 0, 0, .75); backdrop-filter: blur(6px);
-  z-index: 2000; display: flex; align-items: center; justify-content: center; padding: 18px;
-  opacity: 0; visibility: hidden; transition: .3s;
-}
-.modal-backdrop.active { opacity: 1; visibility: visible; }
-.modal {
-  position: relative; background: #FFFFFF; border: 1px solid var(--border-subtle);
-  border-radius: 20px; max-width: 800px; width: 100%; max-height: 88dvh; overflow-y: auto;
-  padding: clamp(22px, 4vw, 36px);
-}
-.modal-close { position: absolute; top: 16px; right: 16px; background: var(--chip-bg); color: var(--text-primary-dark); border: none; }
-.modal h2 { font: 400 2rem var(--font-display); text-transform: uppercase; letter-spacing: 0.01em; margin: 6px 0 14px; padding-right: 40px; }
-.modal-cat { font: 600 .74rem var(--font-mono); letter-spacing: .1em; color: var(--accent-primary); text-transform: uppercase; }
-.modal-img { width: 100%; max-height: 340px; object-fit: cover; border-radius: 12px; margin-bottom: 18px; }
-.modal p { color: var(--text-muted-light); line-height: 1.7; margin-bottom: 20px; }
-.modal-links { display: flex; gap: 12px; flex-wrap: wrap; }
-
-/* =========================================================
-   RESPONSIVE BREAKPOINTS
-========================================================= */
-@media (max-width: 1024px) {
-  .split-project-grid { grid-template-columns: 1fr; }
-  .discuss-project-card { grid-template-columns: 1fr; gap: 36px; padding: 36px; }
-  .about-card { grid-template-columns: 1fr; gap: 28px; }
-  .cred-grid { grid-template-columns: repeat(2, 1fr); }
-  .cred-card, .cred-card:nth-child(n+4) { grid-column: span 1; }
-  .cred-card:last-child { grid-column: span 2; }
-}
-@media (max-width: 768px) {
-  .nav-links, .split-cta { display: none; }
-  .hamburger { display: inline-flex; }
-  .hero-editorial { padding-top: 104px; min-height: auto; }
-  .hero-stage { grid-template-columns: 1fr; min-height: auto; text-align: left; }
-  .hero-left-copy { padding-bottom: 24px; }
-  .hero-portrait-img { height: 420px; width: 100%; }
-  .hire-circle-badge { width: 88px; height: 88px; font-size: .64rem; left: 16px; bottom: 56px; }
-  .hero-name-watermark { font-size: clamp(3.4rem, 15vw, 5.5rem); bottom: -4px; }
-  .split-project-card { grid-template-columns: 1fr; }
-  .layered-mockup-stage { order: -1; }
-  .form-split-row { grid-template-columns: 1fr; gap: 18px; }
-  .exp-row { grid-template-columns: 1fr; gap: 10px; padding: 24px 0; }
-  .exp-date { text-align: left; order: -1; }
-  .acad-row { grid-template-columns: 1fr 70px; gap: 10px 14px; }
-  .acad-row .bar { grid-column: 1 / -1; order: 3; }
-  .acad-stats, .about-metrics { grid-template-columns: 1fr; }
-  .cred-grid { grid-template-columns: 1fr; }
-  .cred-card:last-child { grid-column: span 1; }
-  .footer-content, .footer-bottom { flex-direction: column; text-align: center; }
-  .footer-nav { justify-content: center; }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .js .reveal { opacity: 1 !important; transform: none !important; }
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  .nav-links{display:none}.hamburger{display:grid}
+  .split-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-stage{grid-template-columns:1fr;padding-top:100px}
+  .hero-left-copy{padding-bottom:0}
+  .hero-visual{height:520px;min-height:0}
+  .discuss-project-card{grid-template-columns:minmax(0,1fr)}
+  .about-card{grid-column:1/-1;grid-row:auto}
+  .metric-box{grid-column:span 2;flex-direction:column;align-items:flex-start}.metric-box span{text-align:left}
+  .exp-row{grid-template-columns:1fr;gap:12px}
+  #skillGroups{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .split-cta{display:none}
+  .split-project-grid,.acad-stats,.form-split-row{grid-template-columns:minmax(0,1fr)}
+  .pillar{grid-column:1/-1}
+  .about-card{padding:28px}
+  .metric-box{padding:18px}.metric-box strong{font-size:40px}.metric-box span{font-size:9px}
+  .discuss-project-card{padding:24px}
+  .schema{grid-template-columns:repeat(2,1fr)}
+  .cred-grid{grid-template-columns:minmax(0,1fr)}
+  .acad-box{padding:8px 18px}
+  .acad-row{grid-template-columns:1fr auto;gap:8px}.acad-row .bar{grid-column:1/-1;grid-row:2}
+  .hero-visual{height:420px}
+  .hero-chip{font-size:9px;padding:9px 11px}.hero-chip.c1{left:0;top:14%}.hero-chip.c2{right:0;bottom:22%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .reveal{opacity:1;transform:none}
 }
 </style>
+<noscript><style>.loader{display:none}</style></noscript>
 </head>
-
 <body>
 
 <a href="#main" class="skip-link">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <!-- Icon sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1099,47 +405,80 @@ footer.dark-footer {
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
 </svg>
 
-<!-- PRELOADER -->
-<div class="loader" id="loader" role="status" aria-live="polite" aria-label="Loading portfolio">
-  <svg viewBox="0 0 1000 230" aria-hidden="true">
-    <defs>
-      <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E05A36"/><stop offset="100%" stop-color="#FF9A7B"/></linearGradient>
-      <clipPath id="lc"><path id="lw" d="M0 230 L1000 230 L1000 230 L0 230 Z"/></clipPath>
-    </defs>
-    <text class="loader-base" x="500" y="174" text-anchor="middle">HASYA</text>
-    <g clip-path="url(#lc)"><text class="loader-fill" x="500" y="174" text-anchor="middle">HASYA</text></g>
-  </svg>
-  <div class="loader-meta"><span>AI/ML &amp; FULL-STACK ENGINEER</span><b id="loaderPct">00%</b></div>
-  <div class="loader-bar" id="loaderBar"></div>
+<!-- PRELOADER (7.5s, once per session; add ?intro to the URL to replay) -->
+<div class="loader" id="loader" role="dialog" aria-label="Loading portfolio">
+  <div class="loader-curtain"></div><div class="loader-curtain"></div><div class="loader-curtain"></div><div class="loader-curtain"></div><div class="loader-curtain"></div>
+  <div class="loader-grid"></div>
+  <button type="button" class="loader-skip" id="loaderSkip">SKIP →</button>
+  <div class="loader-body">
+    <svg viewBox="0 0 1000 230" aria-hidden="true">
+      <defs>
+        <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E05A36"/><stop offset="65%" stop-color="#FF9A7B"/><stop offset="100%" stop-color="#188DFB"/></linearGradient>
+        <clipPath id="lc"><path id="lw" d="M0 230 L1000 230 L1000 230 L0 230 Z"/></clipPath>
+      </defs>
+      <text class="loader-base" x="500" y="200" text-anchor="middle">HASYA</text>
+      <g clip-path="url(#lc)"><text class="loader-fill" x="500" y="200" text-anchor="middle">HASYA</text></g>
+    </svg>
+    <div class="loader-roles" aria-hidden="true"><span id="loaderRole">DATA ENGINEERING</span></div>
+    <div class="loader-meta"><span>AI DEVELOPER &amp; DATA ENGINEER<br>AI/ML &amp; FULL-STACK ENGINEER</span></div>
+    <div class="loader-ring-wrap" aria-hidden="true">
+      <div class="loader-ring-box">
+        <svg viewBox="0 0 120 120">
+          <defs><linearGradient id="loaderGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E05A36"/><stop offset="100%" stop-color="#188DFB"/></linearGradient></defs>
+          <circle class="loader-ring-bg" cx="60" cy="60" r="52"></circle>
+          <circle class="loader-ring" id="loaderRing" cx="60" cy="60" r="52"></circle>
+        </svg>
+        <b class="loader-ring-pct" id="loaderPct">00%</b>
+      </div>
+    </div>
+  </div>
 </div>
 <script>
 (() => {
   const l = document.getElementById('loader'); if (!l) return;
+  const isCaseStudy = new URLSearchParams(location.search).has('case-study') || location.hash.startsWith('#case-study/'); /* preloader never runs for case-study open/return */
+  if (isCaseStudy) { l.remove(); return; }
+  const replay = /[?&]intro\b/.test(location.search);
   let seen = false; try { seen = sessionStorage.getItem('seen') === '1'; } catch (e) {}
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (seen || reduce) { l.remove(); return; }
-  const wave = document.getElementById('lw'), pct = document.getElementById('loaderPct'), bar = document.getElementById('loaderBar');
-  const DUR = 1100; let start = 0, loaded = document.readyState === 'complete', closed = false;
-  window.addEventListener('load', () => loaded = true, { once: true });
-  document.body.style.overflow = 'hidden';
-  const close = () => {
+  if (!replay && (seen || matchMedia('(prefers-reduced-motion: reduce)').matches)) { l.remove(); return; }
+  const $ = id => document.getElementById(id);
+  const wave = $('lw'), pct = $('loaderPct'), ring = $('loaderRing'), role = $('loaderRole'), skip = $('loaderSkip');
+  const RING_C = 2 * Math.PI * 52; /* circular progress circumference */
+  const roles = ['DATA ENGINEERING', 'LAKEHOUSE ETL', 'AGENTIC AI'];
+  const DUR = 7500, start = performance.now();
+  let closed = false, current = 0;
+  document.documentElement.style.overflow = 'hidden';
+  const onKey = e => { if (e.key === 'Escape') close(); };
+  function close() {
     if (closed) return; closed = true;
     try { sessionStorage.setItem('seen', '1'); } catch (e) {}
+    document.removeEventListener('keydown', onKey);
     l.classList.add('exit');
-    setTimeout(() => { l.remove(); document.body.style.overflow = ''; }, 500);
-  };
-  const tick = now => {
-    if (!start) start = now;
-    const r = Math.min(1, (now - start) / DUR);
-    const p = Math.round((1 - Math.pow(1 - r, 2.2)) * 100);
-    pct.textContent = String(p).padStart(2, '0') + '%'; bar.style.width = p + '%';
-    const y = 230 - p * 2.3, a = 5 * Math.sin(now * .018);
+    document.documentElement.style.overflow = '';
+    setTimeout(() => l.remove(), 1100);
+  }
+  skip.addEventListener('click', close);
+  document.addEventListener('keydown', onKey);
+  const tick = () => {
+    if (closed) return;
+    const r = Math.min(1, (performance.now() - start) / DUR);
+    const eased = r < .5 ? 2 * r * r : 1 - Math.pow(-2 * r + 2, 2) / 2;
+    const p = Math.round(eased * 100);
+    pct.textContent = String(p).padStart(2, '0') + '%';
+    ring.style.strokeDashoffset = String(RING_C * (1 - eased));
+    l.style.setProperty('--load-brightness', (0.35 + 0.65 * eased).toFixed(3)); /* brightness rises with percentage */
+    const y = 230 - eased * 240, a = 9 * Math.sin(performance.now() * .005) * (1 - r);
     wave.setAttribute('d', `M0 ${y} Q125 ${y - a} 250 ${y} T500 ${y} T750 ${y} T1000 ${y} L1000 230 L0 230 Z`);
-    if (r >= 1 && loaded) { setTimeout(close, 150); return; }
-    if (now - start > 4000) { close(); return; }
+    const next = Math.min(2, Math.floor(r * 3));
+    if (next !== current) {
+      current = next; role.classList.add('swap');
+      setTimeout(() => { role.textContent = roles[next]; role.classList.remove('swap'); }, 300);
+    }
+    if (r >= 1) { setTimeout(close, 200); return; }
     requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);
+  setTimeout(close, DUR + 600);
 })();
 </script>
 
@@ -1182,91 +521,67 @@ footer.dark-footer {
 
 <main id="main">
 
-<!-- =========================================================
-     SECTION A: DARK EDITORIAL HERO (UPGRADED FROM IMAGE 1)
-========================================================= -->
+<!-- HERO -->
 <section class="hero-editorial" id="home">
   <div class="hero-stage">
-
-    <!-- Left editorial copy -->
     <div class="hero-left-copy reveal">
-      <span class="hero-eyebrow">AI/ML &amp; FULL-STACK ENGINEER</span>
+      <span class="hero-eyebrow">AI DEVELOPER &amp; DATA ENGINEER</span>
       <h1 class="hero-display-headline">
-        <span class="bright">CODE THAT </span> <span class="muted">BRIDGES</span><br>
-        <span class="muted">MACHINE LEARNING</span><br>
-        <span class="muted">AND USER DESIGN</span>
+       <span class="bright">ENGINEERING</span> <span class="muted">THE</span><br>
+        <span class="muted">PIPELINES THAT</span><br>
+        <span class="muted">POWER REAL AI</span>
       </h1>
       <p class="hero-sub-bio">
-        Computer Engineering student at LDRP-ITR building intelligent machine learning pipelines, RAG assistants, and full-stack web applications.
+       Computer Engineering student at LDRP-ITR building scalable Databricks ETL pipelines, Medallion architectures, RAG assistants, and full-stack AI applications.
       </p>
       <div class="hero-quick-links">
         <span class="hero-status-pill"><i></i> OPEN TO INTERNSHIPS &amp; ROLES</span>
+        <a href="#projects" class="btn btn-primary">Explore Projects <svg class="ic" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
       </div>
     </div>
 
-    <!-- Orb + portrait + chips + badge -->
     <div class="hero-visual">
       <div class="hero-orb" aria-hidden="true"></div>
-
       <img
         id="heroPortraitImg"
         class="hero-portrait-img"
         src="hasya-portrait.webp"
-        onerror="this.onerror=function(){this.onerror=null;this.src='hasya-protrait.png'};this.src='hasya-portrait.png'"
+        onerror="this.onerror=function(){this.onerror=function(){this.onerror=null;this.style.visibility='hidden'};this.src='hasya-protrait.png'};this.src='hasya-portrait.png'"
         alt="Portrait of Hasya Patel"
         width="440"
         height="570"
         fetchpriority="high"
       >
-      <!-- <span class="hero-chip c1" aria-hidden="true"><b>●</b> RAG · LANGCHAIN</span>
-      <span class="hero-chip c2" aria-hidden="true"><b>●</b> PYTHON · FASTAPI</span> -->
-
-      <!-- <a href="#contact" class="hire-circle-badge">HIRE ME<br>NOW</a> -->
+      <span class="hero-chip c1" aria-hidden="true"><b>●</b>DATABRICKS · PYSPARK</span>
+      <span class="hero-chip c2" aria-hidden="true"><b>●</b>GENAI · RAG · LANGCHAIN</span>
     </div>
   </div>
-
-  <!-- Giant name, behind the portrait -->
   <div class="hero-name-watermark" aria-hidden="true">HASYA PATEL</div>
 </section>
 
-<!-- =========================================================
-     ABOUT & METRICS CARD (PICTO HARMONIZATION)
-========================================================= -->
+<!-- ABOUT BENTO -->
 <section class="about-overlap-wrap" id="about">
-  <div class="container">
-    <div class="about-card reveal">
-      <div>
-        <span class="eyebrow">About Me</span>
-        <h2>I am an AI/ML &amp; Full-Stack Software Engineer</h2>
-        <p>
-          I design and engineer end-to-end applications combining Python, Flask, FastAPI, and React with applied machine learning and data analytics. From pharmacy ERP systems to agricultural AI decision tools, I focus on clean architecture and measurable impact.
-        </p>
-        <div class="about-actions">
-          <a href="#projects" class="btn btn-primary">My Projects <svg class="ic" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
-          <a href="hasyaresume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent">Download CV <svg class="ic" aria-hidden="true"><use href="#i-file"/></svg></a>
-        </div>
-      </div>
-      <div class="about-metrics">
-        <div class="metric-box">
-          <strong>2</strong>
-          <span>AI/ML Internships</span>
-        </div>
-        <div class="metric-box">
-          <strong id="statProjects">13</strong>
-          <span>Projects Built</span>
-        </div>
-        <div class="metric-box">
-          <strong>8.33</strong>
-          <span>Peak Sem SPI</span>
-        </div>
+  <div class="container bento">
+    <div class="tile about-card reveal">
+      <span class="eyebrow">About Me</span>
+      <h2>I am an AI/ML &amp; Full-Stack Software Engineer</h2>
+      <p><strong>B.E. Computer Engineering at LDRP-ITR</strong>, currently building Databricks Medallion pipelines and applied AI systems.</p>
+      <p>I design and engineer end-to-end applications combining Python, Flask, FastAPI, and React with applied machine learning and data analytics. From pharmacy ERP systems to agricultural AI decision tools, I focus on clean architecture and measurable impact.</p>
+      <div class="about-actions">
+        <a href="#projects" class="btn btn-primary">Explore Projects <svg class="ic" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+        <a href="hasyaresume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent">Download CV <svg class="ic" aria-hidden="true"><use href="#i-file"/></svg></a>
       </div>
     </div>
+    <div class="tile metric-box reveal"><strong>2+</strong><span>AI/ML Internships</span></div>
+    <div class="tile metric-box reveal"><strong id="statProjects">16</strong><span>Projects Built</span></div>
+    <div></div>
+    <article class="tile pillar reveal"><small>01</small><h3>Data Engineering</h3><p>Databricks Medallion ETL, Delta Lake, Unity Catalog and star-schema modelling for BI.</p></article>
+    <article class="tile pillar reveal"><small>02</small><h3>Generative AI &amp; Agents</h3><p>RAG assistants, LLM applications and domain-scoped Genie Agents.</p></article>
+    <article class="tile pillar reveal"><small>03</small><h3>Full-Stack Web</h3><p>Flask, FastAPI and React applications backed by MySQL.</p></article>
   </div>
 </section>
 
-<!-- =========================================================
-     SECTION B: TAKE A LOOK AT MY RECENT PROJECT (IMAGE 2 SPEC)
-========================================================= -->
+<!-- PROJECTS -->
 <section class="projects-editorial" id="projects">
   <div class="container">
     <div class="projects-header-row reveal">
@@ -1275,17 +590,12 @@ footer.dark-footer {
         <span>Browse All</span> <svg class="ic" aria-hidden="true"><use href="#i-arrow-r"/></svg>
       </button>
     </div>
-
     <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
-
-    <!-- 2-Column Horizontal Split-Card Grid -->
     <div class="split-project-grid" id="projectGrid"></div>
   </div>
 </section>
 
-<!-- =========================================================
-     EXPERIENCE
-========================================================= -->
+<!-- EXPERIENCE -->
 <section class="content-sec alt" id="experience">
   <div class="container">
     <div class="section-head reveal">
@@ -1294,7 +604,6 @@ footer.dark-footer {
       <p>Technical training, applied machine learning and software development through industry-aligned programs.</p>
     </div>
     <div class="exp-stack">
-
       <article class="exp-row reveal">
         <div class="exp-role">AI &amp; Machine Learning Intern</div>
         <div>
@@ -1340,27 +649,7 @@ footer.dark-footer {
   </div>
 </section>
 
-
-<!-- EXPERIENCE LETTER MODAL -->
-<div class="modal-backdrop" id="docModalBackdrop">
-  <div class="modal doc-modal-box" role="dialog" aria-modal="true" aria-labelledby="docModalTitle">
-    <button class="icon-btn modal-close" id="docModalClose" aria-label="Close letter preview">
-      <svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>
-    </button>
-    <span class="modal-cat" id="docModalSub"></span>
-    <h2 id="docModalTitle"></h2>
-    <img class="doc-modal-img" id="docModalImg" src="" alt="Internship Document Preview">
-    <div class="modal-links" style="justify-content:center;">
-      <a class="btn btn-primary" id="docModalOpenFull" href="#" target="_blank" rel="noopener noreferrer">
-        Open Full Image <svg class="ic" aria-hidden="true"><use href="#i-external"/></svg>
-      </a>
-    </div>
-  </div>
-</div>
-
-<!-- =========================================================
-     SKILLS
-========================================================= -->
+<!-- SKILLS -->
 <section class="content-sec" id="skills">
   <div class="container">
     <div class="section-head reveal">
@@ -1372,9 +661,7 @@ footer.dark-footer {
   </div>
 </section>
 
-<!-- =========================================================
-     MID-PAGE DARK CTA BANNER (PICTO SECTION HARMONIZATION)
-========================================================= -->
+<!-- CTA -->
 <section class="mid-cta-banner">
   <div class="container reveal">
     <h2>Do you have a Project Idea?<br>Let's discuss your project!</h2>
@@ -1383,9 +670,7 @@ footer.dark-footer {
   </div>
 </section>
 
-<!-- =========================================================
-     CREDENTIALS
-========================================================= -->
+<!-- CREDENTIALS -->
 <section class="content-sec" id="credentials">
   <div class="container">
     <div class="section-head reveal">
@@ -1394,7 +679,7 @@ footer.dark-footer {
       <p>Selected certifications, technical training and applied data-science qualifications.</p>
     </div>
     <div class="cred-grid">
-     <article class="cred-card reveal">
+      <article class="cred-card reveal">
         <div>
           <div class="cred-tag">01 / Artificial Intelligence</div>
           <h3 class="cred-title">Getting Started with Artificial Intelligence</h3>
@@ -1432,9 +717,7 @@ footer.dark-footer {
   </div>
 </section>
 
-<!-- =========================================================
-     EDUCATION
-========================================================= -->
+<!-- EDUCATION -->
 <section class="content-sec alt" id="academics">
   <div class="container">
     <div class="section-head reveal">
@@ -1445,107 +728,55 @@ footer.dark-footer {
     <div class="acad-stats reveal">
       <div class="stat-tile"><strong>6</strong><small>Semesters completed</small></div>
       <div class="stat-tile"><strong>8.33</strong><small>Best SPI · Sem 6</small></div>
-      <div class="stat-tile"><strong>+0.85</strong><small>SPI growth since Sem 1</small></div>
+      <div></div>
     </div>
     <div class="acad-box reveal" id="acadBox"></div>
   </div>
 </section>
 
-<!-- =========================================================
-     SECTION C: "LET'S DISCUSS YOUR PROJECT" (PICTO OVERLAP CARD)
-========================================================= -->
+<!-- CONTACT -->
 <section class="contact-wrapper-section" id="contact">
   <div class="container">
     <div class="discuss-project-card reveal">
-      <!-- Left Column: Info Rows + Socials -->
       <div class="discuss-left">
         <h2>Let’s discuss your Project</h2>
         <p>I'm available for internships, software engineering roles, and freelance collaborations. Drop me a line if you have a project you think I'd be a good fit for.</p>
-
         <div class="info-stack">
           <div class="picto-info-item">
             <div class="picto-icon-box"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></div>
-            <div>
-              <small>Address:</small>
-              <strong>Gandhinagar, Gujarat, India</strong>
-            </div>
+            <div><small>Address:</small><strong>Gandhinagar, Gujarat, India</strong></div>
           </div>
-
           <a class="picto-info-item" href="mailto:studyfor1505@gmail.com">
             <div class="picto-icon-box"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></div>
-            <div>
-              <small>My Email:</small>
-              <strong>studyfor1505@gmail.com</strong>
-            </div>
+            <div><small>My Email:</small><strong>studyfor1505@gmail.com</strong></div>
           </a>
-
           <a class="picto-info-item" href="hasyaresume.pdf" target="_blank" rel="noopener noreferrer">
             <div class="picto-icon-box"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg></div>
-            <div>
-              <small>Curriculum Vitae:</small>
-              <strong>Download Resume (PDF)</strong>
-            </div>
+            <div><small>Curriculum Vitae:</small><strong>Download Resume (PDF)</strong></div>
           </a>
         </div>
-
         <div class="picto-socials" aria-label="Social Links">
-          <a class="picto-social-btn active" href="https://github.com/Hasya1505" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>
-          </a>
-          <a class="picto-social-btn" href="https://www.linkedin.com/in/hasya-patel-667b5629b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>
-          </a>
-          <a class="picto-social-btn" href="mailto:studyfor1505@gmail.com" aria-label="Email">
-            <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>
-          </a>
-          <a class="picto-social-btn" href="https://hasyapatel15githubio.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Portfolio">
-            <svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>
-          </a>
+          <a class="picto-social-btn active" href="https://github.com/Hasya1505" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a class="picto-social-btn" href="https://www.linkedin.com/in/hasya-patel-667b5629b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a class="picto-social-btn" href="mailto:studyfor1505@gmail.com" aria-label="Email"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></a>
+          <a class="picto-social-btn" href="https://hasyapatel15githubio.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Portfolio"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></a>
         </div>
       </div>
 
-      <!-- Right Column: Minimalist Bottom-Border Inquiry Form -->
       <div class="discuss-right">
         <p>I'm always open to discussing product development work, AI/ML engineering roles, or partnership opportunities.</p>
-
         <form class="underline-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
           <input type="hidden" name="access_key" value="268917ce-3ada-4e6c-b4ea-2034eee66208">
           <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-          <div class="u-field-group">
-            <label for="cName" class="sr-only">Name*</label>
-            <input class="u-input" id="cName" type="text" name="name" autocomplete="name" placeholder="Name*" required>
-          </div>
-
-          <div class="u-field-group">
-            <label for="cEmail" class="sr-only">Email*</label>
-            <input class="u-input" id="cEmail" type="email" name="email" autocomplete="email" placeholder="Email*" required>
-          </div>
-
-          <div class="u-field-group">
-            <label for="cLocation" class="sr-only">Location</label>
-            <input class="u-input" id="cLocation" type="text" name="location" placeholder="Location">
-          </div>
-
+          <div><label for="cName" class="sr-only">Name*</label><input class="u-input" id="cName" type="text" name="name" autocomplete="name" placeholder="Name*" required></div>
+          <div><label for="cEmail" class="sr-only">Email*</label><input class="u-input" id="cEmail" type="email" name="email" autocomplete="email" placeholder="Email*" required></div>
+          <div><label for="cLocation" class="sr-only">Location</label><input class="u-input" id="cLocation" type="text" name="location" placeholder="Location"></div>
           <div class="form-split-row">
-            <div class="u-field-group">
-              <label for="cBudget" class="sr-only">Role / Budget*</label>
-              <input class="u-input" id="cBudget" type="text" name="budget" placeholder="Role / Budget*" required>
-            </div>
-            <div class="u-field-group">
-              <label for="cSubject" class="sr-only">Subject*</label>
-              <input class="u-input" id="cSubject" type="text" name="subject" placeholder="Subject*" required>
-            </div>
+            <div><label for="cBudget" class="sr-only">Role / Budget*</label><input class="u-input" id="cBudget" type="text" name="budget" placeholder="Role / Budget*" required></div>
+            <div><label for="cSubject" class="sr-only">Subject*</label><input class="u-input" id="cSubject" type="text" name="subject" placeholder="Subject*" required></div>
           </div>
-
-          <div class="u-field-group">
-            <label for="cMsg" class="sr-only">Message*</label>
-            <textarea class="u-input" id="cMsg" name="message" rows="3" placeholder="Message*" required></textarea>
-          </div>
-
-          <button type="submit" class="form-submit-btn" id="submitBtn">
-            <span>Submit</span> <svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>
-          </button>
+          <div><label for="cMsg" class="sr-only">Message*</label><textarea class="u-input" id="cMsg" name="message" rows="3" placeholder="Message*" required></textarea></div>
+          <button type="submit" class="form-submit-btn" id="submitBtn"><span>Submit</span> <svg class="ic" aria-hidden="true"><use href="#i-send"/></svg></button>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -1555,17 +786,15 @@ footer.dark-footer {
 
 </main>
 
-<!-- =========================================================
-     DARK FOOTER (BRIDGED BY OVERLAP CONTACT CARD)
-========================================================= -->
+<!-- CASE STUDY PAGE (same-tab full-page view at #case-study/<project-id>; no reload, no preloader) -->
+<section id="caseStudyPage" aria-label="Project case study"></section>
+
 <footer class="dark-footer">
   <div class="container">
     <div class="footer-content">
       <div class="footer-brand-row">
         <span class="footer-badge-icon">HP</span>
-        <div class="footer-brand">
-          <h4>Hasya Patel</h4>
-        </div>
+        <div class="footer-brand"><h4>Hasya Patel</h4></div>
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="#home">Home</a>
@@ -1584,67 +813,59 @@ footer.dark-footer {
   </div>
 </footer>
 
-<!-- PROJECT MODAL -->
-<div class="modal-backdrop" id="modalBackdrop">
-  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
-    <button class="icon-btn modal-close" id="modalClose" aria-label="Close project details"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
-    <span class="modal-cat" id="pmCategory"></span>
-    <h2 id="pmTitle"></h2>
-    <img class="modal-img" id="pmImage" src="" alt="" onerror="this.style.display='none'">
-    <p id="pmOverview"></p>
-    <div class="modal-links" id="pmLinks"></div>
+<!-- EXPERIENCE LETTER MODAL -->
+<div class="modal-backdrop" id="docModalBackdrop">
+  <div class="modal doc-modal-box" role="dialog" aria-modal="true" aria-labelledby="docModalTitle">
+    <button class="icon-btn modal-close" id="docModalClose" aria-label="Close letter preview"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <span class="modal-cat" id="docModalSub"></span>
+    <h2 id="docModalTitle"></h2>
+    <img class="doc-modal-img" id="docModalImg" alt="Internship Document Preview">
+    <div class="modal-links" style="justify-content:center;">
+      <a class="btn btn-primary" id="docModalOpenFull" href="#contact" target="_blank" rel="noopener noreferrer">Open Full Image <svg class="ic" aria-hidden="true"><use href="#i-external"/></svg></a>
+    </div>
   </div>
 </div>
 
 <script>
-/* ===== helpers ===== */
+/* ===== helpers & icons (defined before any data that uses them) ===== */
 const ic = n => `<svg class="ic" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const D  = n => `https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/${n}/${n}-original.svg`;
 const SK = 'https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg';
 const PBI = 'https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg';
-const PBI_FALLBACK = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">' +
-  '<path fill="#F2C811" d="M8 39h13v17H8z"/><path fill="#E6A700" d="M23 25h13v31H23z"/>' +
-  '<path fill="#D98C00" d="M38 8h13v48H38z"/><path fill="#F7D44A" d="M8 31h13v6H8z"/>' +
-  '</svg>'
-);
+const svgUri = svg => 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg.trim());
+const icon = body => svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">${body}</svg>`);
+const PBI_FALLBACK = svgUri('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="#F2C811" d="M8 39h13v17H8z"/><path fill="#E6A700" d="M23 25h13v31H23z"/><path fill="#D98C00" d="M38 8h13v48H38z"/><path fill="#F7D44A" d="M8 31h13v6H8z"/></svg>');
 
-function projectArtwork(id, variant = 'front') {
-  const p = projects.find(item => item.id === id);
-  if (!p) return '';
-  const palettes = {
-    genai: ['#1A162B', '#7C3AED', '#C084FC', '#F5F3FF'],
-    fullstack: ['#1C1C1C', '#E05A36', '#FF8E6E', '#FAF8F5'],
-    analytics: ['#141B29', '#188DFB', '#67E8F9', '#F0F7FF'],
-    ml: ['#1F1726', '#E05A36', '#FBBF24', '#FFF5F2'],
-    web: ['#14212B', '#188DFB', '#38BDF8', '#F0F9FF']
-  };
-  const [bg, accent, glow, pale] = palettes[p.domain] || palettes.fullstack;
-  const escapeSvg = v => String(v).replace(/[&<>"']/g, ch => ({
-    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;'
-  }[ch]));
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
-    <rect width="800" height="600" fill="${variant === 'back' ? '#262626' : bg}"/>
-    <circle cx="640" cy="120" r="240" fill="${accent}" fill-opacity="0.22"/>
-    <rect x="44" y="44" width="712" height="512" rx="20" fill="${pale}"/>
-    <rect x="44" y="44" width="712" height="44" rx="12" fill="#EAE6DF"/>
-    <circle cx="72" cy="66" r="6" fill="#E05A36"/><circle cx="92" cy="66" r="6" fill="#FBBF24"/><circle cx="112" cy="66" r="6" fill="#22C55E"/>
-    <text x="72" y="146" fill="#141414" font-family="Arial,sans-serif" font-size="30" font-weight="800">${escapeSvg(p.title)}</text>
-    <text x="72" y="178" fill="#666666" font-family="Arial,sans-serif" font-size="16">${escapeSvg(p.tag)}</text>
-    <rect x="72" y="210" width="310" height="150" rx="14" fill="${accent}"/>
-    <rect x="404" y="210" width="320" height="150" rx="14" fill="#FFFFFF" stroke="#E2DDD5"/>
-    <rect x="72" y="382" width="652" height="135" rx="14" fill="#FFFFFF" stroke="#E2DDD5"/>
-    <rect x="96" y="238" width="140" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.85"/>
-    <rect x="96" y="264" width="210" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.55"/>
-    <rect x="430" y="242" width="160" height="12" rx="6" fill="#141414"/>
-    <rect x="430" y="268" width="240" height="10" rx="5" fill="#A3A3A3"/>
-    <rect x="430" y="292" width="190" height="10" rx="5" fill="#D4D4D4"/>
-  </svg>`;
-  return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
-}
+const DE_ICONS = {
+  databricks: icon('<path fill="#FF3621" d="M16 4L4 10.6l12 6.6 10-5.5v3.2l-10 5.5-12-6.6v3.4l12 6.6 12-6.6v-6.6L16 4z"/><path fill="#E05A36" d="M4 20.6v3.4L16 30.6l12-6.6v-3.4l-12 6.6-12-6.6z"/>'),
+  spark: icon('<path fill="#E25A1C" d="M19.5 3.5l-4.2 8.2-9.3 1.2 6.8 6.4-1.7 9.2 8.4-4.5 8.3 4.5-1.6-9.2 6.8-6.4-9.3-1.2z"/><circle cx="19.5" cy="16.5" r="2.2" fill="#FFFFFF"/>'),
+  deltalake: icon('<polygon points="16,4 28,26 4,26" fill="#00ADD4" stroke="#141414" stroke-width="1.8" stroke-linejoin="round"/><polygon points="16,12 22.5,24 9.5,24" fill="#FFFFFF"/>'),
+  medallion: icon('<rect x="4" y="21" width="24" height="5.5" rx="2" fill="#B45309" stroke="#141414" stroke-width="1.5"/><rect x="6" y="13.5" width="20" height="5.5" rx="2" fill="#94A3B8" stroke="#141414" stroke-width="1.5"/><rect x="8" y="6" width="16" height="5.5" rx="2" fill="#F59E0B" stroke="#141414" stroke-width="1.5"/>'),
+  unity: icon('<path d="M16 4l10 4.5v8c0 6.2-4.3 10.6-10 12.5C10.3 27.1 6 22.7 6 16.5v-8L16 4z" fill="#1C1C1C"/><circle cx="16" cy="14" r="3" fill="#E05A36"/><path stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" d="M11 21c1.3-2.2 3.1-3.2 5-3.2s3.7 1 5 3.2"/>'),
+  lakeflow: icon('<rect x="3" y="12" width="6.5" height="8" rx="2" fill="#188DFB"/><rect x="12.8" y="6" width="6.5" height="7" rx="2" fill="#E05A36"/><rect x="12.8" y="19" width="6.5" height="7" rx="2" fill="#E05A36"/><rect x="22.5" y="12" width="6.5" height="8" rx="2" fill="#16A34A"/><path stroke="#141414" stroke-width="1.8" stroke-linecap="round" d="M9.5 16h3.3M19.3 9.5l3.2 4.5M19.3 22.5l3.2-4.5"/>'),
+  genie: icon('<rect x="4" y="6" width="24" height="17" rx="4" fill="#1C1C1C"/><path fill="#E05A36" d="M13 10l1.4 3.6L18 15l-3.6 1.4L13 20l-1.4-3.6L8 15l3.6-1.4z"/><path stroke="#38BDF8" stroke-width="2" stroke-linecap="round" d="M20 12h4M20 16h3"/><path fill="#1C1C1C" d="M10 23l-2 4.5 5.5-4.5z"/>')
+};
+
+const AI_ICONS = {
+  langchain: icon('<path fill="#16A34A" d="M12 6a5 5 0 0 0-5 5v9c0 2.5 2 4 4.5 4H14v-4h-2a2 2 0 0 1-2-2v-7a2 2 0 0 1 4 0v1h3v-1a5 5 0 0 0-5-5z"/><path fill="#F59E0B" d="M14 9.5l3.5 1.5L14 12.5z"/><circle cx="11.5" cy="10" r="1.1" fill="#FFFFFF"/><g stroke="#141414" stroke-width="2.2" stroke-linecap="round"><rect x="17" y="14" width="7" height="11" rx="3.5" transform="rotate(-30 20.5 19.5)"/><rect x="21" y="10" width="7" height="11" rx="3.5" transform="rotate(-30 24.5 15.5)"/></g>'),
+  genai: icon('<path fill="#E05A36" d="M13 4l2.3 6.7L22 13l-6.7 2.3L13 22l-2.3-6.7L4 13l6.7-2.3z"/><path fill="#F59E0B" d="M24 17l1.2 3.3L28.5 21.5l-3.3 1.2L24 26l-1.2-3.3-3.3-1.2 3.3-1.2z"/><path fill="#188DFB" d="M23 5l.9 2.1L26 8l-2.1.9L23 11l-.9-2.1L20 8l2.1-.9z"/>'),
+  llms: icon('<rect x="8" y="8" width="14" height="14" rx="3" fill="#141414"/><rect x="11.5" y="11.5" width="7" height="7" rx="1.5" stroke="#E05A36" stroke-width="1.8"/><path stroke="#141414" stroke-width="2" stroke-linecap="round" d="M12 5v3M18 5v3M12 22v3M18 22v3M5 12h3M5 18h3M22 12h3"/><path fill="#188DFB" d="M20 17h8a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4l-3 2.5V25h-1a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2z"/>'),
+  openai: icon('<g stroke="#141414" stroke-width="2.1" stroke-linejoin="round"><path d="M16 4.5a5.5 5.5 0 0 1 5.1 3.4A5.5 5.5 0 0 1 27.5 13a5.5 5.5 0 0 1-2.4 8.2A5.5 5.5 0 0 1 16 27.5a5.5 5.5 0 0 1-5.1-3.4A5.5 5.5 0 0 1 4.5 19a5.5 5.5 0 0 1 2.4-8.2A5.5 5.5 0 0 1 16 4.5z"/><polygon points="16,10.5 20.8,13.2 20.8,18.8 16,21.5 11.2,18.8 11.2,13.2"/><path d="M16 4.5v6M26.2 10.5l-5.4 2.7M26.2 21.5l-5.4-2.7M16 27.5v-6M5.8 21.5l5.4-2.7M5.8 10.5l5.4 2.7"/></g>'),
+  mistral: icon('<path fill="#FACC15" d="M4 6h4v4H4zM24 6h4v4h-4z"/><path fill="#FB923C" d="M4 10h8v4H4zM20 10h8v4h-8z"/><path fill="#F97316" d="M4 14h24v4H4z"/><path fill="#EA580C" d="M4 18h4v4H4zM14 18h4v4h-4zM24 18h4v4h-4z"/><path fill="#DC2626" d="M3 22h6v4H3zM23 22h6v4h-6z"/>'),
+  rag: icon('<rect x="5" y="4" width="15" height="20" rx="2.5" fill="#F3EFE9" stroke="#141414" stroke-width="2"/><path stroke="#888888" stroke-width="1.8" stroke-linecap="round" d="M8.5 9h8M8.5 13h6M8.5 17h4"/><circle cx="20" cy="19" r="5" fill="#FFFFFF" stroke="#188DFB" stroke-width="2.2"/><path stroke="#188DFB" stroke-width="2.4" stroke-linecap="round" d="M23.8 22.8L28 27"/><path fill="#E05A36" d="M25 3l1 2.5L28.5 6.5 26 7.5 25 10l-1-2.5L21.5 6.5 24 5.5z"/>'),
+  vectordb: icon('<ellipse cx="14" cy="7.5" rx="9" ry="3.5" fill="#E05A36" stroke="#141414" stroke-width="1.8"/><path d="M5 7.5v7c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5v-7" fill="#FAF8F5" stroke="#141414" stroke-width="1.8"/><path d="M5 14.5v7c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5v-7" fill="#F3EFE9" stroke="#141414" stroke-width="1.8"/><circle cx="11" cy="13.5" r="1.4" fill="#188DFB"/><circle cx="16.5" cy="14" r="1.4" fill="#E05A36"/><circle cx="12" cy="20.5" r="1.4" fill="#E05A36"/><circle cx="17" cy="20" r="1.4" fill="#188DFB"/><path stroke="#188DFB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M24 12l4-4m0 0h-3m3 0v3"/>'),
+  prompt: icon('<rect x="3" y="6" width="26" height="20" rx="4" fill="#1C1C1C"/><path stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M8 13l4 3.5L8 20M14.5 20h5"/><path fill="#E05A36" d="M23.5 9l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/>'),
+  agentic: icon('<path stroke="#141414" stroke-width="2" stroke-linecap="round" d="M10 9.5a8 8 0 0 1 12 0M23.5 13a8 8 0 0 1-5 11.5M13.5 24.5A8 8 0 0 1 8.5 13"/><circle cx="16" cy="7" r="3.2" fill="#E05A36"/><circle cx="24" cy="20" r="3.2" fill="#188DFB"/><circle cx="8" cy="20" r="3.2" fill="#141414"/><path stroke="#E05A36" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M19.5 7l2.5 2-2.5 1.5"/>'),
+  toolcalling: icon('<rect x="3" y="7" width="26" height="18" rx="4" fill="#FAF8F5" stroke="#141414" stroke-width="2"/><path stroke="#E05A36" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M10 12.5L6.5 16 10 19.5M22 12.5l3.5 3.5-3.5 3.5"/><text x="16" y="18.5" text-anchor="middle" fill="#141414" font-family="monospace" font-size="7.5" font-weight="800">API</text>')
+};
 
 /* ===== PROJECT DATA ===== */
 const projects = [
+  { id:'tenetic-comscore-intelligence', domain:'data-engineering', featured:true, title:'Tenetic Comscore Intelligence', category:'Data Engineering & Databricks', tag:'Databricks · Medallion ETL · 6 Genie Agents',
+    summary:'End-to-end Databricks Medallion ETL pipeline (tenetic-comscore-medallion-etl), Unity Catalog star schema, BI dashboard, and 6 domain-scoped AI/BI Genie Agents.',
+    overview:'Enterprise Databricks lakehouse platform built on Serverless compute and synced via Git folders (TENETIC_Task1). Automates Bronze-to-Silver-to-Gold Delta pipelines (tenetic-comscore-medallion-etl) with schema contracts to build a governed star schema (fact_audience_monthly, dim_property, dim_geography, dim_platform, dim_date, agg_property_kpis). Powers an executive dashboard (Top 5 Properties by Unique Visitors) and 6 specialized Databricks Genie Agents—Executive & Leadership, Media & Category Intelligence, Engagement & Content Analytics, Product & Platform Strategy, Regional Marketing & Growth, and the Tenetic Unified Orchestrator—for natural-language BI.',
+    image:'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80', repo:'https://github.com/Hasya1505/TENETIC_Task1', live:'',
+    icons:[DE_ICONS.databricks, DE_ICONS.spark, DE_ICONS.deltalake, DE_ICONS.genie] },
   { id:'youtube-ai-studio', domain:'genai', featured:true, title:'YouTube AI Studio', category:'Generative AI & RAG', tag:'Flask · FAISS · Gemini & Gemma RAG',
     summary:'Video summarization and RAG Q&A web application with persisted JSON transcript caching, FAISS vector indexes, and multi-model LLM fallback.',
     overview:'End-to-end YouTube knowledge studio utilizing persisted JSON transcript caching, FAISS vector indexes, and automatic multi-model fallback across Google Gemini and Gemma models for structured summarization and grounded video Q&A.',
@@ -1724,224 +945,479 @@ const projects = [
 projects.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
 document.getElementById('statProjects').textContent = projects.length;
 
+/* ===== bespoke card previews (illustrative UI, no real data) ===== */
+const accents = { 'data-engineering':'#188DFB', genai:'#7C3AED', fullstack:'#E05A36', analytics:'#188DFB', ml:'#D97706', web:'#0891B2' };
+const R = (x,y,w,h,f,r=8,o=1) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" opacity="${o}"/>`;
+const C = (x,y,r,f,o=1) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" opacity="${o}"/>`;
+const L = (d,s,w=4) => `<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const T = (x,y,t,f='#9A968F',s=13) => `<text x="${x}" y="${y}" fill="${f}" font-family="monospace" font-size="${s}" font-weight="700">${t}</text>`;
+const many = (n, fn) => Array.from({ length:n }, (_, i) => fn(i)).join('');
+const W = '#FFFFFF', P = '#2A2A2A', G = '#4A4A4A';
+const art = {
+  'youtube-ai-studio': a => R(40,70,300,170,P,12)+C(190,155,32,a)+`<path d="M180 140l26 15-26 15z" fill="${W}"/>`+R(40,256,300,8,G,4)+R(40,256,120,8,a,4)+R(360,70,240,232,P,12)+T(378,98,'ASK THE VIDEO')+R(420,112,164,34,a)+R(376,158,190,54,G)+R(440,224,144,30,a)+R(376,266,206,24,G)+T(40,295,'FAISS INDEX · JSON CACHE'),
+  'tone-forge-ai': a => ['EMAIL','LINKEDIN','X THREAD'].map((t,i)=>R(40+i*120,70,110,32,i?P:a,16)+T(58+i*120,91,t,W,12)).join('')+R(40,118,360,186,P,12)+many(6,i=>R(60,140+i*25,i===5?170:320-(i%3)*34,10,i?G:W,5))+R(416,118,184,186,P,12)+T(434,146,'TONE')+many(3,i=>R(434,168+i*42,148,6,G,3)+R(434,168+i*42,[96,60,120][i],6,a,3)+C(434+[96,60,120][i],171+i*42,8,W)),
+  'medistore-pro': a => R(40,70,350,234,P,12)+T(60,100,'GST INVOICE',W)+many(5,i=>R(60,120+i*30,150-(i%2)*30,10,G,5)+R(250,120+i*30,50,10,G,5)+R(320,120+i*30,50,10,i===2?a:G,5))+R(250,274,120,16,a,5)+R(406,70,194,234,P,12)+T(424,98,'BATCH STOCK')+many(5,i=>R(424+i*34,280-[90,130,70,150,110][i],22,[90,130,70,150,110][i],i===3?a:G,5)),
+  'krishimitra': a => T(40,82,'SOIL INPUTS')+['N','MOISTURE','pH'].map((t,i)=>R(40,96+i*68,200,56,P,10)+T(56,120+i*68,t,W)+R(56,130+i*68,168,7,G,4)+R(56,130+i*68,[120,88,140][i],7,a,4)).join('')+R(264,96,336,192,P,14)+T(284,124,'CROP RECOMMENDATION')+L('M430 262V180','#3DDC84',8)+L('M430 215q-60 0-60-50 55 0 60 50M430 200q60 0 60-50-55 0-60 50','#3DDC84',8),
+  'netflix-content-eda': a => T(40,80,'RELEASES × GENRE')+many(60,i=>R(40+(i%12)*47,94+Math.floor(i/12)*30,42,25,'#E05A36',5,(.12+((i*7)%11)/12).toFixed(2)))+L('M40 300C130 296 180 270 270 278S420 240 600 252',a,4),
+  'sportshub': a => T(40,82,'VENUE SLOTS')+many(24,i=>R(40+(i%6)*95,98+Math.floor(i/6)*52,84,42,[1,4,8,15,16,21].includes(i)?a:P,8))+T(40,328,'BOOKED',a)+T(130,328,'OPEN'),
+  'ahmedabad-real-estate': a => T(40,80,'PREDICTED vs ACTUAL')+L('M50 300H390M50 300V95','#555',2)+many(28,i=>C(70+i*11,292-i*6.4-((i*37)%31-15),5,i%3?a:W,.85))+L('M60 290L380 106','#188DFB',3)+R(414,95,186,205,P,12)+L('M460 190l48-42 48 42v66h-96z',a,6)+R(494,220,28,36,a,3),
+  'dynamic-weather-ui': a => R(40,70,560,140,P,14)+C(120,140,38,'#FBBF24')+C(160,160,28,'#D9E6F2')+C(195,166,22,'#D9E6F2')+R(130,160,70,28,'#D9E6F2',14)+R(260,108,200,18,W,9)+R(260,142,290,10,G,5)+R(260,166,240,10,G,5)+many(5,i=>R(40+i*115,224,100,84,P,12)+C(90+i*115,254,14,i%2?'#D9E6F2':'#FBBF24')+R(62+i*115,284,56,9,a,5)),
+  'youtube-eda': a => T(40,82,'VIEW VELOCITY')+L('M40 280C110 270 130 130 200 150S270 250 340 200 430 90 600 110',a,5)+L('M40 295C150 290 200 240 300 250S480 200 600 190','#E05A36',4)+many(9,i=>R(48+i*62,310,40,10,G,5)),
+  'house-price-exploration': a => T(40,80,'CORRELATION MATRIX')+many(36,i=>{const d=Math.abs(i%6-Math.floor(i/6));return R(40+(i%6)*42,94+Math.floor(i/6)*36,37,31,d%2?'#E05A36':a,5,(1-d*.16).toFixed(2))})+T(330,80,'PRICE DISTRIBUTION')+many(9,i=>{const h=[30,60,110,170,195,140,95,55,30][i];return R(330+i*31,306-h,25,h,a,4)}),
+  'nifty50-time-series': a => T(40,80,'PRICE · MOVING AVERAGE')+many(28,i=>{const y=250-i*4.5-Math.sin(i*.9)*30;return L(`M${48+i*20} ${y-24}v48`,i%4<2?'#3DDC84':'#E05A36',2)+R(42+i*20,y-10,12,20,i%4<2?'#3DDC84':'#E05A36',2)})+L('M48 262C190 250 260 190 370 196S500 140 590 120',a,5),
+  'loan-approval-prediction': a => T(40,82,'APPLICANT RISK FACTORS')+many(5,i=>R(40,100+i*40,250,28,P,7)+R(50,110+i*40,[190,120,210,80,150][i],8,a,4))+L('M360 240a100 100 0 0 1 200 0',G,22)+L('M360 240a100 100 0 0 1 160-80',a,22)+L('M460 240l42-58',W,6)+C(460,240,12,W)+T(398,286,'APPROVAL ODDS'),
+  'credit-card-fraud-detection': a => T(40,82,'TRANSACTIONS · SMOTE')+many(90,i=>C(48+((i*73)%380),105+((i*41)%195),5,'#8D8982',.55))+many(12,i=>C(330+((i*29)%80),120+((i*17)%70),6,'#FF5A4F'))+L('M300 100q10 130 170 130',a,4)+R(490,110,110,70,P,12)+T(506,150,'FLAGGED','#FF5A4F'),
+  'movie-recommender': a => T(40,82,'COSINE SIMILARITY')+L('M60 290L250 120',a,6)+L('M60 290L290 190','#E05A36',6)+L('M145 214q28 16 36 37',W,3)+C(250,120,10,a)+C(290,190,10,'#E05A36')+many(4,i=>R(340,96+i*56,260,46,P,10)+R(352,104+i*56,24,30,i?G:a,4)+R(390,108+i*56,150-i*16,9,W,4)+R(390,126+i*56,190-i*34,7,a,4)),
+  'ecommerce-interface': a => R(40,68,560,34,P,8)+R(56,80,90,10,W,5)+C(574,85,9,a)+many(8,i=>{const x=40+(i%4)*143,y=114+Math.floor(i/4)*106;return R(x,y,131,96,P,10)+R(x+10,y+10,111,46,i%3?G:a,6)+R(x+10,y+66,70,8,W,4)+R(x+10,y+80,40,8,a,4)})
+};
+art['tenetic-comscore-intelligence'] = a => T(40,82,'BRONZE → SILVER → GOLD')+['#D08A4C','#C3CCD8','#F4B63F'].map((c,i)=>R(40+i*200,100,160,80,c,12)).join('')+L('M205 140h30M405 140h30',a,5)+many(5,i=>R(40,204+i*22,500-i*85,13,a,6));
+
+const previewSVG = p => {
+  const a = accents[p.domain];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" aria-hidden="true">${R(0,0,640,360,'#1C1C1C',0)}${C(600,30,190,a,.14)}${art[p.id](a)}</svg>`;
+};
+const badges = p => `<div class="tech-badges">${p.icons.map(src => `<span><img src="${src}" alt="${iconName(src)}" title="${iconName(src)}" onerror="this.parentElement.remove()"></span>`).join('')}</div>`;
+function iconName(src) {
+  const de = { databricks:'Databricks', spark:'Apache Spark', deltalake:'Delta Lake', genie:'Databricks Genie' };
+  const hit = Object.keys(de).find(k => DE_ICONS[k] === src);
+  if (hit) return de[hit];
+  if (src === SK) return 'Scikit-learn';
+  const m = src.match(/icons\/([a-z0-9]+)\//);
+  const names = { python:'Python', flask:'Flask', mysql:'MySQL', react:'React', fastapi:'FastAPI', pandas:'Pandas', numpy:'NumPy', javascript:'JavaScript' };
+  return m ? names[m[1]] || m[1] : 'Technology';
+}
+
 /* ===== reveal-on-scroll ===== */
-const io = new IntersectionObserver(entries => {
+const io = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
   entries.forEach(e => {
     if (!e.isIntersecting) return;
-    const el = e.target, i = [...el.parentElement.children].indexOf(el);
-    el.style.transitionDelay = Math.min(i, 5) * 60 + 'ms';
-    el.classList.add('in-view');
-    setTimeout(() => el.style.transitionDelay = '', 900);
-    io.unobserve(el);
+    e.target.classList.add('in-view');
+    io.unobserve(e.target);
   });
-}, { threshold: .08, rootMargin: '0px 0px -10px 0px' });
-const observeReveals = (root = document) => root.querySelectorAll('.reveal:not(.in-view)').forEach(el => io.observe(el));
+}, { threshold:.06 }) : null;
+const observeReveals = (root = document) => root.querySelectorAll('.reveal:not(.in-view)').forEach(el => io ? io.observe(el) : el.classList.add('in-view'));
 
-/* ===== projects: horizontal split-cards + Browse All ===== */
-const PAGE = 6;
-const filters = [
-  ['all','All Projects'],
-  ['genai','Generative AI'],
-  ['ml','AI & Machine Learning'],
-  ['fullstack','Full-Stack'],
-  ['analytics','Data Analytics'],
-  ['web','Web Apps']
-];
-let state = { filter:'all', expanded:false };
+/* ===== projects ===== */
+const PAGE = 9; /* 3 columns x 3 rows */
+const DE_ONLY_ID = 'tenetic-comscore-intelligence'; /* shown only in the dedicated Data Engineering section */
+const filters = [['all','All Projects'],['data-engineering','Data Engineering'],['genai','Generative AI'],['ml','AI & Machine Learning'],['fullstack','Full-Stack'],['analytics','Data Analytics'],['web','Web Apps']];
+const state = { filter:'all', expanded:false };
 const grid = document.getElementById('projectGrid'), browseAllBtn = document.getElementById('browseAllBtn');
 
 document.getElementById('filters').innerHTML = filters.map(([k, l]) =>
-  `<button type="button" class="chip" data-f="${k}" aria-pressed="${k === 'all'}">${l}</button>`
-).join('');
+  `<button type="button" class="chip" data-f="${k}" aria-pressed="${k === 'all'}">${l}</button>`).join('');
 
-function splitCardHTML(p) {
+function cardHTML(p) {
   return `
-  <article class="split-project-card reveal">
+  <article class="split-project-card reveal" style="--accent:${accents[p.domain]}" data-id="${p.id}">
+    <div class="preview"><img class="card-img" src="${p.image}" alt="${p.title} project template preview" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.querySelector('.preview-fallback').hidden=false;this.remove()"><div class="preview-fallback" hidden>${previewSVG(p)}</div><span class="split-card-cat">${p.category}</span></div>
     <div class="split-card-info">
-      <div>
-        <div class="split-card-cat">${p.category}</div>
-        <h3>${p.title}</h3>
-        <p>${p.summary}</p>
+      <div><h3>${p.title}</h3><div class="card-tag">${p.tag}</div></div>
+      <p class="sum">${p.summary}</p>
+      ${badges(p)}
+      <div class="card-foot">
+        <a class="case-study-link" href="#case-study/${p.id}" data-case="${p.id}"><span>Case Study</span> ${ic('arrow-r')}</a>
+        <div class="card-links">
+          ${p.repo ? `<a href="${p.repo}" target="_blank" rel="noopener noreferrer">${ic('github')} GitHub</a>` : ''}
+          ${p.live ? `<a href="${p.live}" target="_blank" rel="noopener noreferrer">${ic('external')} Live</a>` : ''}
+        </div>
       </div>
-      <button type="button" class="case-study-link" data-open="${p.id}" aria-haspopup="dialog">
-        <span>Case Study</span> ${ic('arrow-r')}
-      </button>
-    </div>
-    <div class="layered-mockup-stage">
-      <img class="mockup-back" src="${p.image}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=projectArtwork('${p.id}', 'back')">
-      <img class="mockup-front" src="${p.image}" alt="${p.title} preview" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=projectArtwork('${p.id}', 'front')">
     </div>
   </article>`;
 }
 
-function renderProjects() {
-  const list = projects.filter(p => state.filter === 'all' || p.domain === state.filter);
-  const shown = state.expanded ? list : list.slice(0, PAGE);
-  grid.innerHTML = shown.map(splitCardHTML).join('');
-  observeReveals(grid);
+function renderProjects(instant = false) {
+  /* Tenetic appears ONLY when the dedicated Data Engineering filter is opened — never in All / Browse All / other filters. */
+  const list = projects.filter(p => p.id === DE_ONLY_ID
+    ? state.filter === 'data-engineering'
+    : state.filter === 'all' || p.domain === state.filter);
+  grid.innerHTML = (state.expanded ? list : list.slice(0, PAGE)).map(cardHTML).join('');
+  if (instant) grid.querySelectorAll('.reveal').forEach(el => el.classList.add('in-view')); else observeReveals(grid);
   browseAllBtn.style.display = list.length > PAGE ? '' : 'none';
   browseAllBtn.setAttribute('aria-expanded', state.expanded);
-  browseAllBtn.innerHTML = state.expanded
-    ? `<span>Show Featured (${PAGE})</span> ${ic('up')}`
-    : `<span>Browse All (${list.length})</span> ${ic('arrow-r')}`;
+  browseAllBtn.innerHTML = state.expanded ? `<span>Show Less (${PAGE})</span> ${ic('up')}` : `<span>Browse All (${list.length})</span> ${ic('arrow-r')}`;
 }
-
 document.getElementById('filters').addEventListener('click', e => {
   const b = e.target.closest('.chip'); if (!b) return;
   state.filter = b.dataset.f; state.expanded = false;
   document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === b));
   renderProjects();
 });
-
 browseAllBtn.addEventListener('click', () => {
   state.expanded = !state.expanded; renderProjects();
   if (!state.expanded) document.getElementById('projects').scrollIntoView({ behavior:'smooth' });
 });
 renderProjects();
 
-/* ===== modal ===== */
-const mb = document.getElementById('modalBackdrop'), modal = mb.querySelector('.modal');
-let lastFocus = null;
-function openModal(id, trigger) {
-  const p = projects.find(x => x.id === id); if (!p) return;
-  lastFocus = trigger;
-  document.getElementById('pmCategory').textContent = p.category + ' · ' + p.tag;
-  document.getElementById('pmTitle').textContent = p.title;
-  const img = document.getElementById('pmImage');
-  img.style.display = ''; img.alt = p.title + ' preview';
-  img.onerror = () => { img.onerror = null; img.src = projectArtwork(p.id, 'front'); };
-  img.referrerPolicy = 'no-referrer';
-  img.src = p.image;
-  document.getElementById('pmOverview').textContent = p.overview || p.summary;
-  document.getElementById('pmLinks').innerHTML =
-    (p.repo ? `<a class="btn btn-primary" href="${p.repo}" target="_blank" rel="noopener noreferrer">${ic('github')} Source Code</a>` : '') +
-    (p.live ? `<a class="btn btn-cobalt" href="${p.live}" target="_blank" rel="noopener noreferrer">${ic('external')} Live Demo</a>` : '') +
-    (!p.repo && !p.live ? `<a class="btn btn-outline-accent" href="#contact" onclick="closeModal()">Request Demo Walkthrough</a>` : '');
-  mb.classList.add('active'); document.body.style.overflow = 'hidden';
-  document.getElementById('modalClose').focus();
-}
-function closeModal() {
-  mb.classList.remove('active'); document.body.style.overflow = '';
-  if (lastFocus) lastFocus.focus();
-}
-grid.addEventListener('click', e => {
-  const card = e.target.closest('.split-project-card');
-  if (!card) return;
-  const btn = card.querySelector('[data-open]');
-  if (btn) openModal(btn.dataset.open, btn);
-});
-document.getElementById('modalClose').addEventListener('click', closeModal);
-mb.addEventListener('click', e => { if (e.target === mb) closeModal(); });
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') { if (mb.classList.contains('active')) closeModal(); toggleDrawer(false); }
-});
+/* ===== case study page (same-tab full-page view: #case-study/<project-id>, History API, no reload / no preloader) ===== */
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-/* ===== skills ===== */
-/* ===== skills ===== */
-const svgUri = svg => 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg.trim());
-
-const AI_ICONS = {
-  langchain: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-    <path fill="#16A34A" d="M12 6a5 5 0 0 0-5 5v9c0 2.5 2 4 4.5 4H14v-4h-2a2 2 0 0 1-2-2v-7a2 2 0 0 1 4 0v1h3v-1a5 5 0 0 0-5-5z"/>
-    <path fill="#F59E0B" d="M14 9.5l3.5 1.5L14 12.5z"/>
-    <circle cx="11.5" cy="10" r="1.1" fill="#FFFFFF"/>
-    <g fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round">
-      <rect x="17" y="14" width="7" height="11" rx="3.5" transform="rotate(-30 20.5 19.5)"/>
-      <rect x="21" y="10" width="7" height="11" rx="3.5" transform="rotate(-30 24.5 15.5)"/>
-    </g>
-  </svg>`),
-
-  genai: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-    <path fill="#E05A36" d="M13 4l2.3 6.7L22 13l-6.7 2.3L13 22l-2.3-6.7L4 13l6.7-2.3z"/>
-    <path fill="#F59E0B" d="M24 17l1.2 3.3L28.5 21.5l-3.3 1.2L24 26l-1.2-3.3-3.3-1.2 3.3-1.2z"/>
-    <path fill="#188DFB" d="M23 5l.9 2.1L26 8l-2.1.9L23 11l-.9-2.1L20 8l2.1-.9z"/>
-  </svg>`),
-
-  llms: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-    <rect x="8" y="8" width="14" height="14" rx="3" fill="#141414"/>
-    <rect x="11.5" y="11.5" width="7" height="7" rx="1.5" stroke="#E05A36" stroke-width="1.8"/>
-    <path stroke="#141414" stroke-width="2" stroke-linecap="round" d="M12 5v3M18 5v3M12 22v3M18 22v3M5 12h3M5 18h3M22 12h3"/>
-    <path fill="#188DFB" d="M20 17h8a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4l-3 2.5V25h-1a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2z"/>
-  </svg>`),
-
-  openai: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="#141414" stroke-width="2.1" stroke-linejoin="round">
-    <path d="M16 4.5a5.5 5.5 0 0 1 5.1 3.4A5.5 5.5 0 0 1 27.5 13a5.5 5.5 0 0 1-2.4 8.2A5.5 5.5 0 0 1 16 27.5a5.5 5.5 0 0 1-5.1-3.4A5.5 5.5 0 0 1 4.5 19a5.5 5.5 0 0 1 2.4-8.2A5.5 5.5 0 0 1 16 4.5z"/>
-    <polygon points="16,10.5 20.8,13.2 20.8,18.8 16,21.5 11.2,18.8 11.2,13.2"/>
-    <path d="M16 4.5v6M26.2 10.5l-5.4 2.7M26.2 21.5l-5.4-2.7M16 27.5v-6M5.8 21.5l5.4-2.7M5.8 10.5l5.4 2.7"/>
-  </svg>`),
-
-  mistral: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-    <rect x="4" y="6" width="4" height="4" fill="#FACC15"/><rect x="24" y="6" width="4" height="4" fill="#FACC15"/>
-    <rect x="4" y="10" width="8" height="4" fill="#FB923C"/><rect x="20" y="10" width="8" height="4" fill="#FB923C"/>
-    <rect x="4" y="14" width="24" height="4" fill="#F97316"/>
-    <rect x="4" y="18" width="4" height="4" fill="#EA580C"/><rect x="14" y="18" width="4" height="4" fill="#EA580C"/><rect x="24" y="18" width="4" height="4" fill="#EA580C"/>
-    <rect x="3" y="22" width="6" height="4" fill="#DC2626"/><rect x="23" y="22" width="6" height="4" fill="#DC2626"/>
-  </svg>`),
-
-  rag: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-    <rect x="5" y="4" width="15" height="20" rx="2.5" fill="#F3EFE9" stroke="#141414" stroke-width="2"/>
-    <path stroke="#888888" stroke-width="1.8" stroke-linecap="round" d="M8.5 9h8M8.5 13h6M8.5 17h4"/>
-    <circle cx="20" cy="19" r="5" fill="#FFFFFF" stroke="#188DFB" stroke-width="2.2"/>
-    <path stroke="#188DFB" stroke-width="2.4" stroke-linecap="round" d="M23.8 22.8L28 27"/>
-    <path fill="#E05A36" d="M25 3l1 2.5L28.5 6.5 26 7.5 25 10l-1-2.5L21.5 6.5 24 5.5z"/>
-  </svg>`),
-
-  vectordb: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-    <ellipse cx="14" cy="7.5" rx="9" ry="3.5" fill="#E05A36" stroke="#141414" stroke-width="1.8"/>
-    <path d="M5 7.5v7c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5v-7" fill="#FAF8F5" stroke="#141414" stroke-width="1.8"/>
-    <path d="M5 14.5v7c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5v-7" fill="#F3EFE9" stroke="#141414" stroke-width="1.8"/>
-    <circle cx="11" cy="13.5" r="1.4" fill="#188DFB"/><circle cx="16.5" cy="14" r="1.4" fill="#E05A36"/>
-    <circle cx="12" cy="20.5" r="1.4" fill="#E05A36"/><circle cx="17" cy="20" r="1.4" fill="#188DFB"/>
-    <path stroke="#188DFB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M24 12l4-4m0 0h-3m3 0v3"/>
-  </svg>`),
-
-  prompt: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-    <rect x="3" y="6" width="26" height="20" rx="4" fill="#1C1C1C"/>
-    <path stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M8 13l4 3.5L8 20M14.5 20h5"/>
-    <path fill="#E05A36" d="M23.5 9l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/>
-  </svg>`),
-
-  agentic: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-    <path stroke="#141414" stroke-width="2" stroke-linecap="round" d="M10 9.5a8 8 0 0 1 12 0M23.5 13a8 8 0 0 1-5 11.5M13.5 24.5A8 8 0 0 1 8.5 13"/>
-    <circle cx="16" cy="7" r="3.2" fill="#E05A36"/>
-    <circle cx="24" cy="20" r="3.2" fill="#188DFB"/>
-    <circle cx="8" cy="20" r="3.2" fill="#141414"/>
-    <path stroke="#E05A36" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M19.5 7l2.5 2-2.5 1.5"/>
-  </svg>`),
-
-  toolcalling: svgUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-    <rect x="3" y="7" width="26" height="18" rx="4" fill="#FAF8F5" stroke="#141414" stroke-width="2"/>
-    <path stroke="#E05A36" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M10 12.5L6.5 16 10 19.5M22 12.5l3.5 3.5-3.5 3.5"/>
-    <text x="16" y="18.5" text-anchor="middle" fill="#141414" font-family="monospace" font-size="7.5" font-weight="800">API</text>
-  </svg>`)
+/* Structured details per project, derived from the project summary/overview/tag
+   (and, for Tenetic, the GitHub README + project history). No invented metrics. */
+const caseDetails = {
+  'tenetic-comscore-intelligence': {
+    problem: 'Comscore Intelligence audience data is powerful but hard to use directly: raw datasets arrive uncleaned, with duplicates, missing and invalid values, inconsistent platform / geography / category spellings, mixed date formats, orphan keys and metrics that are easy to aggregate wrongly (for example, unique visitors and reach percentage are not simply additive across platforms). Business users also need to ask questions in natural language without writing SQL, while trusting that the numbers follow one governed definition.',
+    solution: 'An end-to-end Databricks Medallion (Bronze → Silver → Gold) data engineering pipeline and AI/BI Genie Space — Tenetic Comscore Intelligence — Medallion Data Engineering & AI/BI Pipeline — built on Unity Catalog (workspace) and Serverless compute, synced via Git folders (TENETIC_Task1). The pipeline (tenetic-comscore-medallion-etl) turns raw Comscore-style datasets into a governed star schema, an executive BI dashboard and 6 domain-scoped Genie Agents for natural-language analytics.',
+    architecture: [
+      'Bronze (workspace.tenetic_bronze): raw ingestion of 5 Comscore Intelligence datasets — properties, geography, platforms, audience_monthly and panel_sessions — with _ingested_at and _source_file audit lineage columns.',
+      'Silver (workspace.tenetic_silver): standardized schemas, multi-format date normalization (try_to_date), composite-grain deduplication, foreign-key integrity filtering, and automated data-quality gates (src/tenetic/quality/data_quality_checks.py) that fail fast on bad data.',
+      'Gold (workspace.tenetic_gold): dimensional star schema (dim_property, dim_geography, dim_platform, dim_date), a grain-locked monthly fact table (fact_audience_monthly), and a pre-aggregated KPI table (agg_property_kpis) computing MoM growth, YoY growth, audience share % and audience rank.',
+      'Governance & AI/BI Genie: Unity Catalog table/column comments and business glossary (apply_uc_metadata.py) paired with a curated Genie Space that enforces non-additive AVG(reach_pct) and cross-platform double-counting guardrails, so platform audiences are never summed as if they were unique people.',
+      'Orchestration: exported Databricks multi-task job DAG (workflows/) runs ingestion, Silver cleaning, quality checks and Gold modelling as one scheduled pipeline.'
+    ],
+    features: [
+      'Databricks Medallion ETL pipeline (tenetic-comscore-medallion-etl): Bronze → Silver → Gold Delta pipelines with schema contracts (config/schema_contracts.yml — source-to-Silver schema and primary/foreign key contracts).',
+      'Unity Catalog star schema: fact_audience_monthly with dim_property, dim_geography, dim_platform, dim_date and agg_property_kpis.',
+      'Executive BI dashboard, including Top 5 Properties by Unique Visitors.',
+      '6 domain-scoped Databricks Genie Agents: Executive & Leadership, Media & Category Intelligence, Engagement & Content Analytics, Product & Platform Strategy, Regional Marketing & Growth, and the Tenetic Unified Orchestrator.',
+      'Data-quality gates in Silver: deduplication at the correct grain, orphan/foreign-key filtering, date normalization and fail-fast assertions.',
+      'Genie guardrails and ground-truth validation: genie/instructions/ rules plus genie/benchmarks/ validation SQL.'
+    ],
+    workflow: [
+      'Ingest: raw CSV datasets land in Bronze Delta tables with audit lineage (_ingested_at, _source_file).',
+      'Clean: Silver standardizes types and spellings, normalizes dates with try_to_date, deduplicates on the composite grain and drops orphan keys.',
+      'Validate: automated data-quality checks assert the Silver tables before anything is published.',
+      'Model: Gold builds the star schema and agg_property_kpis with MoM / YoY growth, audience share % and rank using window functions.',
+      'Serve: Unity Catalog metadata and glossary comments feed the BI dashboard and the 6 Genie Agents for natural-language questions.',
+      'Repository structure: config/schema_contracts.yml · src/tenetic/ingestion/ · src/tenetic/transformations/silver/ · src/tenetic/quality/ · src/tenetic/transformations/gold/ · src/tenetic/governance/ · genie/instructions/ & genie/benchmarks/ · workflows/.',
+      'Sample Genie prompts: “Show the top 5 digital properties by unique visitors in the latest month.” · “Which properties had the highest Year-over-Year audience growth?” · “Compare total unique visitors and average reach percentage by sub-category.”',
+      'Honest data note: real Comscore data was not available, so a synthetic Comscore stand-in dataset was generated at data-engineering scale and deliberately left uncleaned in Bronze — duplicates, nulls, orphans and inconsistent spellings included — to prove the cleaning, deduplication and data-quality steps end to end.'
+    ],
+    outcomes: [
+      'A governed, analytics-ready lakehouse model where audience, reach, engagement, growth, share and ranking metrics follow one documented definition.',
+      'Natural-language BI through Genie Agents that respect non-additive metrics instead of producing confident but wrong sums.',
+      'Reusable engineering patterns: schema contracts, fail-fast quality gates, Unity Catalog governance and a multi-task Databricks job DAG.'
+    ]
+  },
+  'youtube-ai-studio': {
+    problem: 'Long videos are slow to review, and asking questions about a video normally means scrubbing through it manually or relying on a generic chatbot that has not actually read the transcript.',
+    solution: 'A video summarization and RAG Q&A web application: the transcript is cached, indexed with FAISS, and used to ground answers from Google Gemini / Gemma models with automatic multi-model fallback.',
+    architecture: ['Flask web application serving the studio UI and API endpoints.','Persisted JSON transcript caching so a processed video does not need to be re-fetched and re-chunked.','FAISS vector indexes over transcript chunks for retrieval-augmented generation.','Multi-model LLM layer with automatic fallback across Google Gemini and Gemma models.'],
+    features: ['Structured video summarization from the transcript.','Grounded Q&A over the video content using retrieved transcript chunks.','Persisted JSON transcript cache for repeat visits.','FAISS vector search for relevant context.','Automatic Gemini / Gemma model fallback.'],
+    workflow: ['Submit a video → transcript is fetched and cached as JSON.','Transcript is chunked, embedded and stored in a FAISS index.','Questions retrieve the most relevant chunks and the LLM answers from that context.'],
+    outcomes: ['Faster video review through summaries plus ask-the-video Q&A.','Practical RAG engineering: caching, vector indexing and model fallback in one small full-stack app.']
+  },
+  'tone-forge-ai': {
+    problem: 'Writing good emails, LinkedIn posts and Twitter/X threads takes time, and generic AI output rarely matches the tone, length or format each platform needs.',
+    solution: 'A multi-platform AI content generator with dedicated workflows for emails, LinkedIn posts and Twitter/X threads, with customizable tone, word count and scenario boilerplate templates, powered by Groq & Gemini LLM APIs.',
+    architecture: ['Flask backend with dedicated generation workflows per platform.','Groq & Gemini LLM APIs for generation, with prompt templates per scenario.','Tone, word-count and boilerplate controls shape each prompt before generation.'],
+    features: ['Email, LinkedIn and Twitter/X generation studios.','Customizable tone and word-count targets.','Scenario boilerplate templates to start from.','Prompt-engineering driven output formatting per platform.'],
+    workflow: ['Pick a platform and scenario → set tone and length → generate → refine and copy the result.'],
+    outcomes: ['One studio for three content formats instead of three separate tools.','Hands-on prompt engineering and multi-provider LLM integration.']
+  },
+  'medistore-pro': {
+    problem: 'Small pharmacies often manage billing, stock, batches and expiry dates in disconnected registers or spreadsheets, which makes GST invoicing and inventory tracking error-prone.',
+    solution: 'An enterprise-grade pharmacy billing, inventory and medicine management ERP with dynamic GST invoicing, batch tracking, supplier tracking, batch-expiry logs, role-based security and Chart.js reporting dashboards.',
+    architecture: ['Flask backend with MySQL as the system of record.','Inventory automation with supplier and batch-expiry tracking.','Role-based security for different staff roles.','Chart.js reporting dashboards for sales and stock views.'],
+    features: ['GST billing with dynamic invoicing.','Medicine inventory and batch tracking.','Supplier tracking and batch-expiry logs.','Role-based access security.','Chart.js reporting dashboards.'],
+    workflow: ['Medicines and batches are stocked → bills are generated with GST → stock and expiry update automatically → dashboards report sales and inventory.'],
+    outcomes: ['A complete pharmacy ERP workflow in one application.','Backend system design practice: relational modelling, billing logic and reporting.']
+  },
+  'krishimitra': {
+    problem: 'Farmers choosing crops without soil and regional data risk poor yields; the decision depends on soil chemistry, nitrogen levels, moisture and local conditions.',
+    solution: 'Krishimitra (AgroSmart) is an agricultural decision platform with XGBoost and Scikit-learn recommendation pipelines that recommend optimal crops from regional soil chemistry, nitrogen levels and moisture datasets, served through a React + FastAPI application.',
+    architecture: ['React frontend for entering soil and regional inputs.','Python FastAPI service exposing the ML recommendation endpoints.','XGBoost and Scikit-learn pipelines for crop recommendation.'],
+    features: ['Crop recommendation from soil chemistry, nitrogen and moisture inputs.','Regional crop-choice guidance.','Modern React + FastAPI full-stack ML serving.'],
+    workflow: ['Enter soil/regional values → FastAPI runs the recommendation pipeline → ranked crop suggestions are returned to the UI.'],
+    outcomes: ['Built during the Emerging Technologies internship at Edunet Foundation · AICTE & IBM SkillsBuild.','End-to-end ML product practice: model pipeline plus a real web interface.']
+  },
+  'netflix-content-eda': {
+    problem: 'A streaming catalog changes over time and across countries; without analysis it is unclear how releases, genres and regional catalogs have shifted.',
+    solution: 'Exploratory data analysis of Netflix title releases, catalog shifts, country-specific trends and runtime patterns over recent decades, presented with heatmaps and trend charts.',
+    architecture: ['Python analysis with Pandas and NumPy.','Heatmaps for release × genre patterns and trend charts over time.','Regional and runtime breakdowns of the catalog.'],
+    features: ['Content distribution across release timelines, genres and regional catalogs.','Heatmap and trend-chart visual reporting.','Country-specific catalog trend analysis.'],
+    workflow: ['Clean the catalog dataset → aggregate by year, genre and country → visualize distributions and trends → draw catalog insights.'],
+    outcomes: ['A clear picture of how the catalog mix changed over time and region.','EDA craft: aggregation, visualization choice and insight storytelling.']
+  },
+  'sportshub': {
+    problem: 'Multi-sport venues struggle with slot booking conflicts, tournament registration and coaching schedules managed manually.',
+    solution: 'A multi-sport venue slot booking, tournament registration and coaching portal with dynamic reservation scheduling, simultaneous venue scheduling, user roles and payment-flow logs.',
+    architecture: ['Backend platform with Python and MySQL.','Dynamic reservation scheduling for venue slots.','User roles for players, coaches and administrators.','Payment-flow logging for bookings.'],
+    features: ['Venue slot booking across multiple sports.','Tournament registration.','Coaching portal.','Real-time / dynamic reservation scheduling.'],
+    workflow: ['Browse venue slots → reserve a slot → registration and payment flow are logged → coaches and admins manage schedules by role.'],
+    outcomes: ['A scalable slot-booking backend design.','Practice with scheduling logic, roles and transactional data.']
+  },
+  'ahmedabad-real-estate': {
+    problem: 'Property prices in Ahmedabad depend on many interacting factors, making manual valuation slow and inconsistent.',
+    solution: 'An internship project: regression modelling with Pandas and Scikit-learn, served through Flask inference endpoints for live property price predictions in a web application.',
+    architecture: ['Pandas data preparation and feature handling.','Scikit-learn regression models for price prediction.','Flask web application with live inference endpoints.'],
+    features: ['Live property price predictions from user inputs.','Regression modelling on Ahmedabad housing data.','Model served through a Flask UI.'],
+    workflow: ['Enter property details → Flask endpoint runs the regression model → predicted price is shown instantly.'],
+    outcomes: ['Built during the AI & Machine Learning internship at Edunet Foundation · AICTE & IBM SkillsBuild.','Full ML lifecycle practice: data, model, evaluation and web deployment.']
+  },
+  'dynamic-weather-ui': {
+    problem: 'Weather information should be glanceable and live, not buried in static pages.',
+    solution: 'A real-time weather tracking app with asynchronous REST API calls and dynamic forecast cards, integrating open meteorological REST APIs and deployed on Vercel.',
+    architecture: ['JavaScript frontend with asynchronous REST API calls.','Open meteorological APIs for live conditions and forecasts.','Dynamic forecast cards that update with API responses.','Deployed live on Vercel.'],
+    features: ['Real-time weather tracking.','Dynamic forecast cards.','Live API integration with async updates.'],
+    workflow: ['Search / load a location → API returns live weather → forecast cards render dynamically.'],
+    outcomes: ['A live, publicly deployed web app.','API integration and dynamic UI rendering practice.']
+  },
+  'youtube-eda': {
+    problem: 'What drives video performance across categories is not obvious from raw view counts alone.',
+    solution: 'Exploratory analysis of YouTube content interaction metrics, view-velocity variance and cross-channel distribution trends, identifying statistical drivers of viral reach.',
+    architecture: ['Python with Pandas for metric aggregation.','Category-wise and cross-channel distribution analysis.','View-velocity and interaction-metric comparisons.'],
+    features: ['Content interaction metric analysis.','View-velocity variance exploration.','Cross-channel distribution trends.'],
+    workflow: ['Clean video-level data → compute interaction and velocity metrics → compare across categories and channels → report drivers of reach.'],
+    outcomes: ['Evidence-based view of what correlates with viral reach.','Statistical EDA and visualization practice.']
+  },
+  'house-price-exploration': {
+    problem: 'House prices are driven by many correlated variables; buyers and analysts need to know which factors actually move valuation.',
+    solution: 'Statistical exploration of property valuation variables, feature correlations and distribution visualisations to explain what drives real-estate prices.',
+    architecture: ['Python with Pandas for analysis.','Correlation analysis across valuation features.','Distribution visualisations for price and key variables.'],
+    features: ['Feature correlation matrix exploration.','Price distribution analysis.','Valuation variable breakdowns.'],
+    workflow: ['Clean housing data → examine distributions → measure correlations → rank the factors that drive price.'],
+    outcomes: ['A clear ranking of valuation drivers.','Foundation for later regression modelling work.']
+  },
+  'nifty50-time-series': {
+    problem: 'Index movements look noisy day to day; trends, volatility and cycles only appear with proper time-series treatment.',
+    solution: 'Quantitative evaluation of the NIFTY50 index using statistical time-series models: rolling volatility, moving averages and cyclical correlations.',
+    architecture: ['Python with NumPy for numerical time-series work.','Moving-average trend lines over index price.','Rolling volatility windows and cyclical correlation checks.'],
+    features: ['Rolling volatility analysis.','Moving-average trend tracking.','Cyclical correlation exploration.'],
+    workflow: ['Load index history → compute returns and rolling statistics → overlay moving averages → interpret trend and volatility regimes.'],
+    outcomes: ['A structured read of index trend and risk behaviour.','Time-series methods practice on real market data.']
+  },
+  'loan-approval-prediction': {
+    problem: 'Manual loan review is slow and inconsistent; lenders need a consistent way to score applicant risk.',
+    solution: 'A supervised credit-scoring classifier using ensemble classifiers that scores applicant risk factors and loan-approval probability to evaluate eligibility and reduce financial risk.',
+    architecture: ['Python with Scikit-learn ensemble classifiers.','Applicant risk-factor features as model inputs.','Approval-probability scoring output.'],
+    features: ['Ensemble classification for approval prediction.','Applicant risk-factor scoring.','Probability-based eligibility output.'],
+    workflow: ['Applicant data → feature preparation → ensemble model → approval probability and decision support.'],
+    outcomes: ['Consistent, data-driven loan screening.','Classification modelling and evaluation practice.']
+  },
+  'credit-card-fraud-detection': {
+    problem: 'Fraudulent transactions are rare compared with genuine ones, so naive classifiers learn to ignore fraud entirely — the classic imbalanced-data problem.',
+    solution: 'A fraud classifier for financial transactions using SMOTE resampling and hyperparameter-tuned models in an anomaly-detection pipeline to catch fraudulent charges.',
+    architecture: ['Python with Scikit-learn classifiers.','SMOTE resampling to balance the minority fraud class.','Hyperparameter tuning for detection performance.'],
+    features: ['SMOTE-based imbalance handling.','Tuned fraud classification models.','Anomaly-detection pipeline for transactions.'],
+    workflow: ['Transaction data → SMOTE resampling → tuned classifier training → fraud flagging on new transactions.'],
+    outcomes: ['A working approach to severely imbalanced classification.','Careful evaluation beyond plain accuracy.']
+  },
+  'movie-recommender': {
+    problem: 'Choosing what to watch next from a huge catalog is hard; recommendations should follow from what a viewer already likes.',
+    solution: 'A content-based recommender that ranks titles from preference vectors using vector-space modelling and cosine similarity.',
+    architecture: ['Python with Scikit-learn vectorization.','Movie content represented as preference/feature vectors.','Cosine similarity ranking for recommendations.'],
+    features: ['Content-based recommendations.','Cosine-similarity ranking.','Preference-vector matching.'],
+    workflow: ['Pick a liked title → build its content vector → rank catalog by cosine similarity → show closest matches.'],
+    outcomes: ['Relevant, explainable recommendations without user-history data.','Vector-space modelling practice.']
+  },
+  'ecommerce-interface': {
+    problem: 'Online storefronts live or die on layout clarity, responsiveness and smooth cart interactions.',
+    solution: 'A responsive e-commerce storefront with a product grid, layout breakpoints, cart-state updates and CSS interaction states, deployed live.',
+    architecture: ['JavaScript + React frontend.','Responsive product grid with CSS layout breakpoints.','Cart-state updates and CSS interaction states.'],
+    features: ['Responsive product grid.','Cart-state interactions.','Modern CSS layout and hover states.'],
+    workflow: ['Browse products → add to cart → cart state updates instantly across breakpoints.'],
+    outcomes: ['A live, publicly deployed storefront UI.','Frontend layout and state-management practice.']
+  }
 };
 
+const caseHost = document.getElementById('caseStudyPage');
+const homeTitle = document.title;
+let caseOpen = false;
+let savedProjectState = null; /* {filter, expanded, scrollY, projectId} — exact place user left */
+
+function syncFilterUI() {
+  document.querySelectorAll('#filters .chip').forEach(c =>
+    c.setAttribute('aria-pressed', String(c.dataset.f === state.filter)));
+}
+function killLoader() { document.getElementById('loader')?.remove(); }
+
+function renderCaseStudy(id) {
+  const proj = projects.find(x => x.id === id);
+  if (!proj) {
+    document.title = 'Case Study Not Found — Hasya Patel';
+    caseHost.innerHTML = `<div class="case-page">
+      <div class="case-topbar"><div class="container">
+        <button type="button" class="case-back" data-back>← Back to Projects</button>
+        <span class="case-topbar-meta">Case Study</span>
+      </div></div>
+      <div class="container case-notfound">
+        <span class="eyebrow">Case Study</span>
+        <h1>Project Not Found</h1>
+        <p style="color:var(--muted);margin-bottom:26px">This case study link does not match any project in the portfolio.</p>
+        <button type="button" class="btn btn-primary" data-back>← Back to Projects</button>
+      </div></div>`;
+    return;
+  }
+  const d = caseDetails[proj.id] || {};
+  document.title = proj.title + ' — Case Study | Hasya Patel';
+  const techItems = proj.icons.map(src => ({ src, name: iconName(src) }));
+  const techNames = [...new Set(proj.tag.split('·').map(t => t.trim()).filter(Boolean))];
+  const list = items => `<ul>${(items || []).map(i => `<li>${esc(i)}</li>`).join('')}</ul>`;
+  let n = 0;
+  const card = (title, inner, cls = '') => inner
+    ? `<article class="case-card ${cls}"><div class="case-card-head"><span class="case-num">${String(++n).padStart(2, '0')}</span><h2>${title}</h2></div>${inner}</article>` : '';
+  const teneticPanels = proj.id === 'tenetic-comscore-intelligence' ? `
+    <div class="panel"><h4>tenetic-comscore-medallion-etl</h4>
+      <div class="pipeline"><div class="stage bronze">BRONZE</div><div class="flow"></div><div class="stage silver">SILVER</div><div class="flow"></div><div class="stage gold">GOLD</div></div></div>
+    <div class="panel"><h4>Unity Catalog · Star schema</h4>
+      <div class="schema">${['dim_property','fact_audience_monthly','dim_geography','dim_platform','dim_date','agg_property_kpis'].map(t => `<span class="${t.startsWith('fact') ? 'fact' : ''}">${t}</span>`).join('')}</div></div>
+    <p style="margin-top:16px">6 Genie Agents</p>
+    <ul class="agents" aria-label="Six Genie Agents">${['Executive & Leadership','Media & Category Intelligence','Engagement & Content Analytics','Product & Platform Strategy','Regional Marketing & Growth','Tenetic Unified Orchestrator'].map(a => `<li>${a}</li>`).join('')}</ul>` : '';
+  const techStackHTML = `<div class="case-tech">
+      ${techItems.map(t => `<span class="case-tech-item"><img src="${t.src}" alt="" width="20" height="20" onerror="this.remove()"><span>${esc(t.name)}</span></span>`).join('')}
+      ${techNames.filter(t => !techItems.some(i => i.name.toLowerCase() === t.toLowerCase()))
+        .map(t => `<span class="case-tech-item"><span>${esc(t)}</span></span>`).join('')}
+    </div>`;
+  const linksHTML = `<div class="case-actions" style="margin-top:0">
+      ${proj.repo ? `<a class="btn btn-primary" href="${proj.repo}" target="_blank" rel="noopener noreferrer">${ic('github')} GitHub Repository</a>` : ''}
+      ${proj.live ? `<a class="btn btn-cobalt" href="${proj.live}" target="_blank" rel="noopener noreferrer">${ic('external')} Live Demo</a>` : ''}
+      ${!proj.repo && !proj.live ? `<span style="color:var(--muted)">No public repository or live demo for this project — happy to walk through it on request.</span>` : ''}
+    </div>`;
+  caseHost.innerHTML = `
+  <div class="case-page">
+    <div class="case-topbar"><div class="container">
+      <button type="button" class="case-back" data-back>← Back to Projects</button>
+      <span class="case-topbar-meta">Case Study · ${esc(proj.category)}</span>
+    </div></div>
+    <div class="case-hero"><div class="container">
+      <span class="case-cat-pill">${esc(proj.category)}</span>
+      <h1>${esc(proj.title)}</h1>
+      <div class="case-tag">${esc(proj.tag)}</div>
+      <p class="case-sum">${esc(proj.summary)}</p>
+      <div class="case-actions">
+        ${proj.repo ? `<a class="btn btn-primary" href="${proj.repo}" target="_blank" rel="noopener noreferrer">${ic('github')} Source Code on GitHub</a>` : ''}
+        ${proj.live ? `<a class="btn btn-cobalt" href="${proj.live}" target="_blank" rel="noopener noreferrer">${ic('external')} Live Demo</a>` : ''}
+        ${!proj.repo && !proj.live ? `<button type="button" class="btn btn-primary" data-contact>Request Demo Walkthrough</button>` : ''}
+        <button type="button" class="btn btn-ghost" data-back>← Back to Projects</button>
+      </div>
+    </div></div>
+    <div class="container case-body">
+      <div class="case-layout">
+        <aside class="case-rail">
+          <button type="button" class="case-back" data-back>← Back to Projects</button>
+          <div class="case-rail-card"><h3>Project Details</h3>
+            <dl class="case-meta">
+              <div><dt>Category</dt><dd>${esc(proj.category)}</dd></div>
+              <div><dt>Focus</dt><dd>${esc(proj.tag)}</dd></div>
+              <div><dt>By</dt><dd>Hasya Patel — AI Developer &amp; Data Engineer</dd></div>
+            </dl>
+          </div>
+          <div class="case-rail-card"><h3>Tech Stack</h3>${techStackHTML}</div>
+        </aside>
+        <div class="case-content">
+          ${card('Overview', `<p>${esc(proj.overview || proj.summary)}</p>`)}
+          ${card('Problem / Context', d.problem ? `<p>${esc(d.problem)}</p>` : '')}
+          ${card('Solution — What I Built', d.solution ? `<p>${esc(d.solution)}</p>` : '')}
+          ${card('Architecture — How It Works', list(d.architecture) + teneticPanels, 'dark')}
+          ${card('Key Features', list(d.features))}
+          ${card('Tech Stack', techStackHTML)}
+          ${card('Data / Workflow', list(d.workflow))}
+          ${card('Outcomes / Learnings', list(d.outcomes))}
+          ${card('Links', linksHTML)}
+          <div class="case-bottom-back">
+            <div><strong>Done reading?</strong><p>Go back to the exact project list you came from — same filter, same place.</p></div>
+            <button type="button" class="case-back" data-back>← Back to Projects</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function openCaseStudy(id, push = true, capture = true) {
+  killLoader(); /* loading animation never runs for case-study navigation */
+  if (!capture) savedProjectState = null; /* direct link: Back goes to projects section */
+  else if (!caseOpen) {
+    savedProjectState = { filter: state.filter, expanded: state.expanded, scrollY: window.scrollY, projectId: id };
+  }
+  renderCaseStudy(id);
+  document.documentElement.classList.add('case-mode');
+  caseOpen = true;
+  if (push) history.pushState({ caseStudy: id, saved: savedProjectState }, '', '#case-study/' + encodeURIComponent(id));
+  window.scrollTo(0, 0);
+}
+
+function closeCaseStudy() {
+  killLoader(); /* no preloader on return either */
+  document.documentElement.classList.remove('case-mode');
+  caseHost.innerHTML = '';
+  document.title = homeTitle;
+  caseOpen = false;
+  if (savedProjectState) {
+    /* restore exact filter + Browse All state + scroll position user left */
+    state.filter = savedProjectState.filter;
+    state.expanded = savedProjectState.expanded;
+    syncFilterUI();
+    renderProjects(true);
+    const y = savedProjectState.scrollY;
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      try { window.scrollTo({ top: y, behavior: 'instant' }); } catch (e) { window.scrollTo(0, y); }
+    }));
+  } else {
+    /* direct case-study link: Back lands on the projects section */
+    state.filter = 'all'; state.expanded = false;
+    syncFilterUI();
+    renderProjects(true);
+    requestAnimationFrame(() => document.getElementById('projects')?.scrollIntoView());
+  }
+}
+
+function goBackToProjects() {
+  if (savedProjectState && history.state && history.state.caseStudy) history.back(); /* popstate restores */
+  else { history.replaceState(null, '', '#projects'); closeCaseStudy(); }
+}
+
+/* Back buttons (sticky top bar, hero, rail, bottom) */
+caseHost.addEventListener('click', e => {
+  if (e.target.closest('[data-back]')) goBackToProjects();
+  else if (e.target.closest('[data-contact]')) {
+    savedProjectState = null;
+    history.replaceState(null, '', '#contact');
+    closeCaseStudy();
+    requestAnimationFrame(() => document.getElementById('contact')?.scrollIntoView());
+  }
+});
+
+/* Browser Back / Forward */
+window.addEventListener('popstate', e => {
+  const m = location.hash.match(/^#case-study\/(.+)$/);
+  if (m) {
+    if (e.state && e.state.saved) savedProjectState = e.state.saved;
+    openCaseStudy(decodeURIComponent(m[1]), false);
+  } else if (caseOpen) {
+    closeCaseStudy();
+  }
+});
+
+/* Card / Case Study click opens same-tab case-study view (external links untouched) */
+document.getElementById('projects').addEventListener('click', e => {
+  const link = e.target.closest('a');
+  if (link) {
+    if (link.classList.contains('case-study-link')) {
+      e.preventDefault();
+      openCaseStudy(link.dataset.case);
+    }
+    return; /* GitHub / Live links behave normally */
+  }
+  const cardEl = e.target.closest('.split-project-card');
+  if (cardEl) openCaseStudy(cardEl.dataset.id);
+});
+
+/* Direct load: #case-study/<id> or legacy ?case-study=<id> (no preloader) */
+(() => {
+  const legacy = new URLSearchParams(location.search).get('case-study');
+  const m = location.hash.match(/^#case-study\/(.+)$/);
+  if (legacy) {
+    history.replaceState(null, '', location.pathname + '#case-study/' + encodeURIComponent(legacy));
+    openCaseStudy(legacy, false, false);
+  } else if (m) {
+    openCaseStudy(decodeURIComponent(m[1]), false, false);
+  }
+})();
+
+/* ===== skills ===== */
 const skillGroups = [
+  ['Data Engineering & Databricks', [['Databricks',DE_ICONS.databricks],['PySpark / Apache Spark',DE_ICONS.spark],['Delta Lake',DE_ICONS.deltalake],['Medallion Architecture',DE_ICONS.medallion],['Unity Catalog',DE_ICONS.unity],['Lakeflow ETL & Jobs',DE_ICONS.lakeflow],['Databricks Genie AI',DE_ICONS.genie]], 'wide feature'],
+  ['AI & LLM engineering', [['LangChain',AI_ICONS.langchain],['Generative AI',AI_ICONS.genai],['Large Language Models (LLMs)',AI_ICONS.llms],['OpenAI API',AI_ICONS.openai],['Mistral AI',AI_ICONS.mistral],['Retrieval-Augmented Generation (RAG)',AI_ICONS.rag],['Vector Databases',AI_ICONS.vectordb],['Prompt Engineering',AI_ICONS.prompt],['Agentic AI',AI_ICONS.agentic],['Tool Calling / APIs',AI_ICONS.toolcalling]], 'wide'],
   ['Languages', [['Python',D('python')],['C++',D('cplusplus')],['Java',D('java')],['JavaScript',D('javascript')],['HTML5',D('html5')],['CSS3',D('css3')]]],
-  ['AI & LLM engineering', [
-    ['LangChain', AI_ICONS.langchain],
-    ['Generative AI', AI_ICONS.genai],
-    ['Large Language Models (LLMs)', AI_ICONS.llms],
-    ['OpenAI API', AI_ICONS.openai],
-    ['Mistral AI', AI_ICONS.mistral],
-    ['Retrieval-Augmented Generation (RAG)', AI_ICONS.rag],
-    ['Vector Databases', AI_ICONS.vectordb],
-    ['Prompt Engineering', AI_ICONS.prompt],
-    ['Agentic AI', AI_ICONS.agentic],
-    ['Tool Calling / APIs', AI_ICONS.toolcalling]
-  ]],
   ['Machine learning & data', [['NumPy',D('numpy')],['Pandas',D('pandas')],['Scikit-learn',SK],['TensorFlow',D('tensorflow')],['PyTorch',D('pytorch')],['Power BI',PBI]]],
   ['Backend & web', [['Flask',D('flask')],['FastAPI',D('fastapi')],['React',D('react')],['MySQL',D('mysql')],['MongoDB',D('mongodb')]]],
-  ['Tools', [
-    ['Git', D('git')],
-    ['GitHub', D('github')],
-    ['Vercel', D('vercel')],
-    ['Netlify', D('netlify')]
-  ]]
+  ['Tools', [['Git',D('git')],['GitHub',D('github')],['Vercel',D('vercel')],['Netlify',D('netlify')]]]
 ];
-document.getElementById('skillGroups').innerHTML = skillGroups.map(([t, items]) => `
-  <div class="skill-group"><h3>${t}</h3><div class="skill-grid">
-    ${items.map(([n, src]) => `<div class="skill-node reveal"><div class="skill-icon"><img src="${src}" alt="${n} logo" loading="lazy" width="32" height="32" ${n === 'Power BI' ? `onerror="this.onerror=null;this.src='${PBI_FALLBACK}'"` : ''}></div><span>${n}</span></div>`).join('')}
+document.getElementById('skillGroups').innerHTML = skillGroups.map(([t, items, cls = '']) => `
+  <div class="skill-group ${cls}"><h3>${t}</h3><div class="skill-grid">
+    ${items.map(([n, src]) => `<div class="skill-node reveal"><div class="skill-icon"><img src="${src}" alt="${n} logo" width="32" height="32" ${n === 'Power BI' ? 'onerror="this.onerror=null;this.src=PBI_FALLBACK"' : 'onerror="this.style.visibility=\'hidden\'"'}></div><span>${n}</span></div>`).join('')}
   </div></div>`).join('');
 
 /* ===== academics ===== */
@@ -1949,7 +1425,7 @@ const sems = [['01','1st Semester',7.48,'Jul 2023 – Dec 2023'],['02','2nd Seme
 const best = Math.max(...sems.map(s => s[2]));
 document.getElementById('acadBox').innerHTML = sems.map(([n, l, v, d]) => `
   <div class="acad-row${v === best ? ' best' : ''}">
-    <div class="acad-sem"><strong>${l}</strong><small>${d}</small></div>
+    <div class="acad-sem"><strong>${l}</strong><small>Sem ${+n} · ${d}</small></div>
     <div class="bar" role="img" aria-label="SPI ${v} out of 10"><i style="width:${v * 10}%"></i></div>
     <div class="acad-val">${v.toFixed(2)} <small>/ 10</small></div>
   </div>`).join('');
@@ -1959,32 +1435,39 @@ observeReveals();
 /* ===== mobile drawer ===== */
 const drawer = document.getElementById('drawer'), backdrop = document.getElementById('backdrop'), openBtn = document.getElementById('menuOpen');
 function toggleDrawer(open) {
+  if (!open && !drawer.classList.contains('active')) return;
   drawer.classList.toggle('active', open); backdrop.classList.toggle('active', open);
   openBtn.setAttribute('aria-expanded', open);
   document.body.style.overflow = open ? 'hidden' : '';
 }
 openBtn.addEventListener('click', () => toggleDrawer(true));
-document.getElementById('menuClose').addEventListener('click', () => toggleDrawer(false));
+document.getElementById('menuClose').addEventListener('click', () => { toggleDrawer(false); openBtn.focus(); });
 backdrop.addEventListener('click', () => toggleDrawer(false));
-drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggleDrawer(false)));
-window.addEventListener('resize', () => { if (innerWidth > 768) toggleDrawer(false); }, { passive:true });
+addEventListener('resize', () => { if (innerWidth > 1000) toggleDrawer(false); }, { passive:true });
 
 /* ===== anchor scroll ===== */
-document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
-  const id = a.getAttribute('href'); if (id.length < 2) return;
+function scrollToId(id) {
   const t = document.querySelector(id); if (!t) return;
-  e.preventDefault();
   const off = document.getElementById('siteHeader').offsetHeight;
-  scrollTo({ top: Math.max(0, t.getBoundingClientRect().top + pageYOffset - off), behavior:'smooth' });
+  scrollTo({ top:Math.max(0, t.getBoundingClientRect().top + scrollY - off), behavior:'smooth' });
+}
+document.querySelectorAll('a[href^="#"]:not(#docModalOpenFull):not(.case-study-link)').forEach(a => a.addEventListener('click', e => {
+  const id = a.getAttribute('href'); if (id.length < 2) return;
+  e.preventDefault(); toggleDrawer(false); scrollToId(id);
 }));
 
-/* ===== scrollspy ===== */
+/* ===== scroll progress + scrollspy ===== */
 const secs = [...document.querySelectorAll('main section[id]')], links = document.querySelectorAll('.nav-links a');
-addEventListener('scroll', () => {
-  const pos = pageYOffset + document.getElementById('siteHeader').offsetHeight + 80; let cur = '';
+const progress = document.getElementById('progress');
+function onScroll() {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  progress.style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
+  const pos = scrollY + 160; let cur = '';
   secs.forEach(s => { if (pos >= s.offsetTop && pos < s.offsetTop + s.offsetHeight) cur = s.id; });
   links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + cur));
-}, { passive:true });
+}
+addEventListener('scroll', onScroll, { passive:true });
+onScroll();
 
 /* ===== contact form ===== */
 const form = document.getElementById('contactForm'), statusEl = document.getElementById('formStatus'), submitBtn = document.getElementById('submitBtn');
@@ -1997,137 +1480,111 @@ form.addEventListener('submit', async e => {
   try {
     const res = await fetch(form.action, { method:'POST', headers:{ Accept:'application/json' }, body:new FormData(form) });
     const data = await res.json();
-    if (res.ok && data.success) {
-      statusEl.className = 'form-status ok';
-      statusEl.textContent = 'Thanks! Your message was sent — I\'ll reply soon.';
-      form.reset();
-    } else throw new Error(data.message || 'Request failed');
+    if (!res.ok || !data.success) throw new Error(data.message || 'Request failed');
+    statusEl.className = 'form-status ok';
+    statusEl.textContent = 'Thanks! Your message was sent — I\'ll reply soon.';
+    form.reset();
   } catch (err) {
     statusEl.className = 'form-status err';
     statusEl.textContent = 'Something went wrong. Please email me directly at studyfor1505@gmail.com.';
   } finally { submitBtn.disabled = false; submitBtn.innerHTML = label; }
 });
-/* ===== Hero portrait: remove flat dark studio background ===== */
+
+/* ===== hero portrait: remove flat dark studio background ===== */
 (() => {
   const img = document.getElementById('heroPortraitImg');
   if (!img) return;
-
   const THRESHOLD = 16;   // raise (e.g. 22) if dark edges remain, lower (e.g. 11) if hair gets eaten
-  const MAX_H = 1300;     // downscale for speed
-
+  const MAX_H = 1300;
   const makeCutout = () => {
     if (!img.naturalWidth || img.dataset.cutoutDone) return;
     img.dataset.cutoutDone = '1';
-
     const scale = Math.min(1, MAX_H / img.naturalHeight);
-    const w = Math.round(img.naturalWidth * scale);
-    const h = Math.round(img.naturalHeight * scale);
+    const w = Math.round(img.naturalWidth * scale), h = Math.round(img.naturalHeight * scale);
     const canvas = document.createElement('canvas');
     canvas.width = w; canvas.height = h;
-    const ctx = canvas.getContext('2d', { willReadFrequently: true });
-
+    const ctx = canvas.getContext('2d', { willReadFrequently:true });
     try {
       ctx.drawImage(img, 0, 0, w, h);
-      const frame = ctx.getImageData(0, 0, w, h);
-      const d = frame.data;
-
-      // Already transparent? Nothing to do.
-      if (d[3] < 250 && d[(w - 1) * 4 + 3] < 250) return;
-
-      // Average the 4 corners as the background colour
-      const corners = [0, (w - 1), (h - 1) * w, (h - 1) * w + (w - 1)];
+      const frame = ctx.getImageData(0, 0, w, h), d = frame.data;
+      if (d[3] < 250 && d[(w - 1) * 4 + 3] < 250) return;   // already transparent
+      const corners = [0, w - 1, (h - 1) * w, (h - 1) * w + (w - 1)];
       let bgR = 0, bgG = 0, bgB = 0;
       corners.forEach(i => { bgR += d[i * 4]; bgG += d[i * 4 + 1]; bgB += d[i * 4 + 2]; });
       bgR /= 4; bgG /= 4; bgB /= 4;
-
-      const visited = new Uint8Array(w * h);
-      const queue = new Int32Array(w * h);
+      const visited = new Uint8Array(w * h), queue = new Int32Array(w * h);
       let head = 0, tail = 0;
-
       const push = (x, y) => {
         const idx = y * w + x;
         if (visited[idx]) return;
         const p = idx * 4;
-        if (Math.hypot(d[p] - bgR, d[p + 1] - bgG, d[p + 2] - bgB) < THRESHOLD) {
-          visited[idx] = 1; queue[tail++] = idx;
-        }
+        if (Math.hypot(d[p] - bgR, d[p + 1] - bgG, d[p + 2] - bgB) < THRESHOLD) { visited[idx] = 1; queue[tail++] = idx; }
       };
-
-      // Flood-fill from the outer border only (protects dark hair/eyes inside)
       for (let x = 0; x < w; x++) { push(x, 0); push(x, h - 1); }
       for (let y = 0; y < h; y++) { push(0, y); push(w - 1, y); }
       while (head < tail) {
-        const idx = queue[head++];
-        const x = idx % w, y = (idx - x) / w;
+        const idx = queue[head++], x = idx % w, y = (idx - x) / w;
         if (x > 0) push(x - 1, y);
         if (x < w - 1) push(x + 1, y);
         if (y > 0) push(x, y - 1);
         if (y < h - 1) push(x, y + 1);
       }
-
-      // Transparent background + soft feathered edge
       for (let i = 0; i < w * h; i++) {
         if (visited[i]) { d[i * 4 + 3] = 0; continue; }
         const x = i % w, y = (i - x) / w;
-        if ((x > 0 && visited[i - 1]) || (x < w - 1 && visited[i + 1]) ||
-            (y > 0 && visited[i - w]) || (y < h - 1 && visited[i + w])) {
-          d[i * 4 + 3] = 140;
-        }
+        if ((x > 0 && visited[i - 1]) || (x < w - 1 && visited[i + 1]) || (y > 0 && visited[i - w]) || (y < h - 1 && visited[i + w])) d[i * 4 + 3] = 140;
       }
-
       ctx.putImageData(frame, 0, 0);
       canvas.toBlob(blob => { if (blob) img.src = URL.createObjectURL(blob); }, 'image/png');
     } catch (err) {
-      // file:// blocks canvas: dark bg blends with hero, circle stays visible behind
-      img.style.mixBlendMode = 'lighten';
+      img.style.mixBlendMode = 'lighten';   // file:// blocks canvas
     }
   };
-
   img.addEventListener('load', makeCutout);
   if (img.complete) makeCutout();
 })();
 
-/* ===== Experience Offer & Completion Letter Lightbox ===== */
-(() => {
-  const docBackdrop = document.getElementById('docModalBackdrop');
-  const docClose = document.getElementById('docModalClose');
-  const docImg = document.getElementById('docModalImg');
-  const docTitle = document.getElementById('docModalTitle');
-  const docSub = document.getElementById('docModalSub');
-  const docFullLink = document.getElementById('docModalOpenFull');
-  let lastDocTrigger = null;
+/* ===== offer & completion letter lightbox ===== */
+const docBackdrop = document.getElementById('docModalBackdrop');
+const docClose = document.getElementById('docModalClose');
+let lastDocTrigger = null;
+function openDocModal(btn) {
+  lastDocTrigger = btn;
+  const src = btn.dataset.docSrc, img = document.getElementById('docModalImg');
+  document.getElementById('docModalTitle').textContent = btn.dataset.docTitle || 'Internship Document';
+  document.getElementById('docModalSub').textContent = btn.dataset.docSub || '';
+  img.src = src;
+  img.alt = btn.dataset.docTitle;
+  document.getElementById('docModalOpenFull').href = src;
+  docBackdrop.classList.add('active');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => docClose.focus(), 50);
+}
+function closeDocModal() {
+  docBackdrop.classList.remove('active');
+  document.body.style.overflow = '';
+  if (lastDocTrigger) lastDocTrigger.focus();
+}
+document.getElementById('experience').addEventListener('click', e => {
+  const btn = e.target.closest('.exp-doc-btn');
+  if (btn) openDocModal(btn);
+});
+docClose.addEventListener('click', closeDocModal);
+docBackdrop.addEventListener('click', e => { if (e.target === docBackdrop) closeDocModal(); });
 
-  function openDocModal(btn) {
-    lastDocTrigger = btn;
-    const src = btn.dataset.docSrc;
-    docTitle.textContent = btn.dataset.docTitle || 'Internship Document';
-    docSub.textContent = btn.dataset.docSub || '';
-    docImg.src = src;
-    docImg.alt = docTitle.textContent;
-    docFullLink.href = src;
-    docBackdrop.classList.add('active');
-    document.body.style.overflow = 'hidden';
-    docClose.focus();
+/* ===== keyboard: Escape + focus trap ===== */
+document.addEventListener('keydown', e => {
+  const open = document.querySelector('.modal-backdrop.active');
+  if (e.key === 'Escape') {
+    if (open === docBackdrop) closeDocModal();
+    toggleDrawer(false);
   }
-
-  function closeDocModal() {
-    docBackdrop.classList.remove('active');
-    document.body.style.overflow = '';
-    if (lastDocTrigger) lastDocTrigger.focus();
+  if (e.key === 'Tab' && open) {
+    const f = [...open.querySelectorAll('button, a[href]')], first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
-
-  document.getElementById('experience')?.addEventListener('click', e => {
-    const btn = e.target.closest('.exp-doc-btn');
-    if (btn) openDocModal(btn);
-  });
-
-  docClose?.addEventListener('click', closeDocModal);
-  docBackdrop?.addEventListener('click', e => { if (e.target === docBackdrop) closeDocModal(); });
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && docBackdrop?.classList.contains('active')) closeDocModal();
-  });
-})();
-
+});
 </script>
 </body>
 </html>
