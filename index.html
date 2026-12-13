@@ -90,7 +90,7 @@ ul{list-style:none}
 .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .js .reveal.in-view{opacity:1;transform:none}
 
-/* ---------- preloader ---------- */
+/* ---------- preloader (Play Store snake-rolling ring) ---------- */
 .loader{position:fixed;inset:0;z-index:400;color:#fff;overflow:hidden;display:grid;place-items:center}
 .loader-curtain{position:absolute;top:0;bottom:0;width:20.2%;background:var(--dark);transition:transform .8s cubic-bezier(.76,0,.24,1)}
 .loader-curtain:nth-child(1){left:0}.loader-curtain:nth-child(2){left:20%;transition-delay:.05s}.loader-curtain:nth-child(3){left:40%;transition-delay:.1s}.loader-curtain:nth-child(4){left:60%;transition-delay:.15s}.loader-curtain:nth-child(5){left:80%;transition-delay:.2s}
@@ -103,21 +103,45 @@ ul{list-style:none}
 .loader-roles{height:22px;margin-top:8px;font:700 13px/22px var(--mono);letter-spacing:.24em;color:var(--cobalt)}
 .loader-roles span{display:block;transition:opacity .3s,transform .3s}
 .loader-roles span.swap{opacity:0;transform:translateY(8px)}
-.loader-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:34px;font:500 12px var(--mono);letter-spacing:.12em;color:#B9B5AE;text-align:left}
-.loader-meta b{font-size:34px;color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
+.loader-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:26px;font:500 12px var(--mono);letter-spacing:.12em;color:#B9B5AE;text-align:left}
 .loader{--load-brightness:.35}
 .loader-body{filter:brightness(var(--load-brightness));transition:filter .12s linear}
 .loader-grid{opacity:calc(.25 + var(--load-brightness) * .75)}
-.loader-ring-wrap{display:flex;justify-content:center;margin-top:26px}
-.loader-ring-box{position:relative;width:132px;height:132px}
-.loader-ring-box svg{width:132px;height:132px;transform:rotate(-90deg)}
-.loader-ring-bg{fill:none;stroke:rgba(255,255,255,.14);stroke-width:7}
-.loader-ring{fill:none;stroke:url(#loaderGrad);stroke-width:7;stroke-linecap:round;stroke-dasharray:326.73;stroke-dashoffset:326.73}
-.loader-ring-pct{position:absolute;inset:0;display:grid;place-items:center;font:700 30px var(--mono);color:#fff;font-variant-numeric:tabular-nums}
+
+/* Play Store snake-rolling download spinner */
+.loader-ring-wrap{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:26px}
+.loader-ring-box{position:relative;width:128px;height:128px}
+.loader-ring-box svg{width:128px;height:128px}
+.loader-ring-bg{fill:none;stroke:rgba(255,255,255,.12);stroke-width:6}
+.loader-snake-rotor{transform-origin:60px 60px;animation:playSnakeSpin 1.45s linear infinite}
+.loader-ring{
+  fill:none;
+  stroke:url(#loaderGrad);
+  stroke-width:6;
+  stroke-linecap:round;
+  stroke-dasharray:326.73;
+  stroke-dashoffset:245;
+  animation:playSnakeDash 1.45s cubic-bezier(.4,0,.2,1) infinite;
+}
+.loader.completing .loader-snake-rotor{animation-duration:.7s}
+.loader.completing .loader-ring{animation:none;stroke-dashoffset:0;transition:stroke-dashoffset .35s var(--ease)}
+@keyframes playSnakeSpin{
+  0%{transform:rotate(-90deg)}
+  100%{transform:rotate(270deg)}
+}
+@keyframes playSnakeDash{
+  0%{stroke-dasharray:26 326.73;stroke-dashoffset:0}
+  50%{stroke-dasharray:230 326.73;stroke-dashoffset:-65}
+  100%{stroke-dasharray:26 326.73;stroke-dashoffset:-326.73}
+}
+.loader-ring-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.loader-ring-pct{font:700 26px/1 var(--mono);color:#fff;font-variant-numeric:tabular-nums}
+.loader-ring-sub{font:700 9px/1 var(--mono);letter-spacing:.18em;color:var(--terra-2);text-transform:uppercase}
 .loader-skip{position:absolute;right:24px;top:22px;color:#B9B5AE;font:500 12px var(--mono);letter-spacing:.18em;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:9px 18px}
 .loader-skip:hover{color:#fff;border-color:var(--terra)}
 .loader.exit .loader-curtain{transform:translateY(-101%)}
 .loader.exit .loader-body,.loader.exit .loader-skip,.loader.exit .loader-grid{opacity:0;transition:opacity .25s}
+  
 
 /* ---------- header ---------- */
 header{position:fixed;inset:0 0 auto;z-index:100;background:rgba(27,27,27,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
@@ -446,7 +470,7 @@ html.case-mode main,html.case-mode footer,html.case-mode header,html.case-mode .
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
 </svg>
 
-<!-- PRELOADER (7.5s, once per session; add ?intro to the URL to replay) -->
+<!-- PRELOADER (Play Store snake-rolling download style; add ?intro to the URL to replay) -->
 <div class="loader" id="loader" role="dialog" aria-label="Loading portfolio">
   <div class="loader-curtain"></div><div class="loader-curtain"></div><div class="loader-curtain"></div><div class="loader-curtain"></div><div class="loader-curtain"></div>
   <div class="loader-grid"></div>
@@ -465,11 +489,22 @@ html.case-mode main,html.case-mode footer,html.case-mode header,html.case-mode .
     <div class="loader-ring-wrap" aria-hidden="true">
       <div class="loader-ring-box">
         <svg viewBox="0 0 120 120">
-          <defs><linearGradient id="loaderGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E05A36"/><stop offset="100%" stop-color="#188DFB"/></linearGradient></defs>
+          <defs>
+            <linearGradient id="loaderGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#E05A36"/>
+              <stop offset="55%" stop-color="#FF9A7B"/>
+              <stop offset="100%" stop-color="#188DFB"/>
+            </linearGradient>
+          </defs>
           <circle class="loader-ring-bg" cx="60" cy="60" r="52"></circle>
-          <circle class="loader-ring" id="loaderRing" cx="60" cy="60" r="52"></circle>
+          <g class="loader-snake-rotor">
+            <circle class="loader-ring" id="loaderRing" cx="60" cy="60" r="52"></circle>
+          </g>
         </svg>
-        <b class="loader-ring-pct" id="loaderPct">00%</b>
+        <div class="loader-ring-center">
+          <b class="loader-ring-pct" id="loaderPct">00%</b>
+          <span class="loader-ring-sub" id="loaderState">LOADING</span>
+        </div>
       </div>
     </div>
   </div>
@@ -477,14 +512,13 @@ html.case-mode main,html.case-mode footer,html.case-mode header,html.case-mode .
 <script>
 (() => {
   const l = document.getElementById('loader'); if (!l) return;
-  const isCaseStudy = new URLSearchParams(location.search).has('case-study') || location.hash.startsWith('#case-study/'); /* preloader never runs for case-study open/return */
+  const isCaseStudy = new URLSearchParams(location.search).has('case-study') || location.hash.startsWith('#case-study/');
   if (isCaseStudy) { l.remove(); return; }
   const replay = /[?&]intro\b/.test(location.search);
   let seen = false; try { seen = sessionStorage.getItem('seen') === '1'; } catch (e) {}
   if (!replay && (seen || matchMedia('(prefers-reduced-motion: reduce)').matches)) { l.remove(); return; }
   const $ = id => document.getElementById(id);
-  const wave = $('lw'), pct = $('loaderPct'), ring = $('loaderRing'), role = $('loaderRole'), skip = $('loaderSkip');
-  const RING_C = 2 * Math.PI * 52; /* circular progress circumference */
+  const wave = $('lw'), pct = $('loaderPct'), stateLabel = $('loaderState'), role = $('loaderRole'), skip = $('loaderSkip');
   const roles = ['DATA ENGINEERING', 'LAKEHOUSE ETL', 'AGENTIC AI'];
   const DUR = 7500, start = performance.now();
   let closed = false, current = 0;
@@ -506,8 +540,7 @@ html.case-mode main,html.case-mode footer,html.case-mode header,html.case-mode .
     const eased = r < .5 ? 2 * r * r : 1 - Math.pow(-2 * r + 2, 2) / 2;
     const p = Math.round(eased * 100);
     pct.textContent = String(p).padStart(2, '0') + '%';
-    ring.style.strokeDashoffset = String(RING_C * (1 - eased));
-    l.style.setProperty('--load-brightness', (0.35 + 0.65 * eased).toFixed(3)); /* brightness rises with percentage */
+    l.style.setProperty('--load-brightness', (0.35 + 0.65 * eased).toFixed(3));
     const y = 230 - eased * 240, a = 9 * Math.sin(performance.now() * .005) * (1 - r);
     wave.setAttribute('d', `M0 ${y} Q125 ${y - a} 250 ${y} T500 ${y} T750 ${y} T1000 ${y} L1000 230 L0 230 Z`);
     const next = Math.min(2, Math.floor(r * 3));
@@ -515,14 +548,18 @@ html.case-mode main,html.case-mode footer,html.case-mode header,html.case-mode .
       current = next; role.classList.add('swap');
       setTimeout(() => { role.textContent = roles[next]; role.classList.remove('swap'); }, 300);
     }
-    if (r >= 1) { setTimeout(close, 200); return; }
+    if (r >= 0.94 && !l.classList.contains('completing')) {
+      l.classList.add('completing');
+      stateLabel.textContent = 'READY';
+    }
+    if (r >= 1) { setTimeout(close, 260); return; }
     requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);
   setTimeout(close, DUR + 600);
 })();
 </script>
-
+  
 <!-- HEADER -->
 <header id="siteHeader">
   <div class="container nav-inner">
