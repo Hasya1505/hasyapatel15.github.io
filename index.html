@@ -103,7 +103,7 @@ header{position:fixed;inset:0 0 auto;z-index:100;background:rgba(27,27,27,.72);b
 /* ---------- hero ---------- */
 .hero-editorial{position:relative;min-height:max(720px,100svh);background:var(--dark);color:#fff;overflow:hidden;display:flex;isolation:isolate}
 .hero-editorial::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.11) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(120deg,#000,transparent 70%);-webkit-mask-image:linear-gradient(120deg,#000,transparent 70%);z-index:-1}
-.hero-stage{width:min(1180px,100% - 40px);margin-inline:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:start;padding-top:118px;padding-bottom:150px}
+.hero-stage{width:min(1180px,100% - 40px);margin-inline:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:start;padding-top:118px;padding-bottom:clamp(120px,13vw,200px)}
 .hero-left-copy{align-self:start;position:relative;z-index:3;padding-top:6px}
 .hero-eyebrow{color:var(--terra-2)}
 .hero-display-headline{font:400 clamp(44px,6.2vw,86px)/1.04 var(--display);letter-spacing:.01em;margin:22px 0}
@@ -117,10 +117,10 @@ header{position:fixed;inset:0 0 auto;z-index:100;background:rgba(27,27,27,.72);b
 .hero-orb{position:absolute;width:min(420px,88%);aspect-ratio:1;border-radius:50%;top:9%;background:radial-gradient(circle at 35% 30%,var(--terra-2),var(--terra) 55%,#8E2E16);box-shadow:0 0 120px rgba(224,90,54,.35)}
 .hero-orb::after{content:'';position:absolute;inset:-26px;border:1px dashed rgba(24,141,251,.55);border-radius:50%;animation:spin 40s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.hero-portrait-img{position:relative;z-index:2;width:min(450px,100%);height:auto;max-height:560px;object-fit:contain;object-position:top;align-self:flex-start}
+.hero-portrait-img{position:relative;z-index:2;width:min(400px,85%);height:auto;max-height:510px;object-fit:contain;object-position:top;align-self:flex-start}
 .hero-chip{position:absolute;z-index:4;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 16px 40px rgba(0,0,0,.35);font:700 11px var(--mono);letter-spacing:.08em;white-space:nowrap;animation:float 6s ease-in-out infinite}
 .hero-chip b{color:var(--terra-2);margin-right:6px}
-.hero-chip.c1{left:-6%;top:16%}.hero-chip.c2{right:-2%;top:58%;bottom:auto;animation-delay:-3s}.hero-chip.c2 b{color:var(--cobalt)}
+.hero-chip.c1{left:-4%;top:16%}.hero-chip.c2{right:-6%;top:62%;bottom:auto;animation-delay:-3s}.hero-chip.c2 b{color:var(--cobalt)}
 @keyframes float{50%{transform:translateY(-10px)}}
 .hero-name-watermark{position:absolute;left:50%;transform:translateX(-50%);bottom:18px;width:100%;text-align:center;white-space:nowrap;font:400 clamp(52px,10.6vw,168px)/1 var(--display);letter-spacing:.04em;color:rgba(241, 236, 236, 0.901);z-index:1;pointer-events:none;user-select:none}
 
@@ -373,8 +373,8 @@ html.case-mode main,html.case-mode footer,html.case-mode header,html.case-mode .
   .cred-grid{grid-template-columns:minmax(0,1fr)}
   .acad-box{padding:8px 18px}
   .acad-row{grid-template-columns:1fr auto;gap:8px}.acad-row .bar{grid-column:1/-1;grid-row:2}
-  .hero-visual{height:auto}.hero-portrait-img{max-height:430px}.hero-name-watermark{font-size:13.5vw;bottom:14px}
-  .hero-chip{font-size:9px;padding:9px 11px}.hero-chip.c1{left:0;top:14%}.hero-chip.c2{right:0;top:58%;bottom:auto}
+  .hero-visual{height:auto}.hero-portrait-img{max-height:380px;width:min(320px,82%)}.hero-name-watermark{font-size:13.5vw;bottom:14px}
+  .hero-chip{font-size:9px;padding:9px 11px}.hero-chip.c1{left:0;top:10%}.hero-chip.c2{right:0;top:68%;bottom:auto}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -549,7 +549,7 @@ html.case-mode main,html.case-mode footer,html.case-mode header,html.case-mode .
         onerror="this.onerror=function(){this.onerror=function(){this.onerror=null;this.style.visibility='hidden'};this.src='hasya-protrait.png'};this.src='hasya-portrait.png'"
         alt="Portrait of Hasya Patel"
         width="440"
-        height="530"
+        height="570"
         fetchpriority="high"
       >
       <span class="hero-chip c1" aria-hidden="true"><b>●</b>DATABRICKS · PYSPARK</span>
